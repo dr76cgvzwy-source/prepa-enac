@@ -1,0 +1,458 @@
+[
+ {
+  "id": "b01",
+  "title": "Electric aircraft for flight training",
+  "voice": "W-GB",
+  "text": "Good morning, this is the six o'clock news. A flying school in the north of Scotland has become the first in the region to train new pilots on an all-electric aircraft. The two-seater, which can fly for around fifty minutes on a single charge, will be used for the first stages of training, such as take-offs, landings and circuits around the airfield. The school says each lesson will cost about a third less than on its petrol-powered aircraft, mainly because electricity is cheaper than aviation fuel and the electric motor needs far less maintenance. Instructors also point out that the aircraft is much quieter, which could ease tensions with residents living near the runway. However, critics warn that the limited endurance makes the aircraft unsuitable for longer cross-country flights, and that students will still need conventional aircraft later in their training. The regional aviation authority says it will review the results after one year before deciding whether other schools should follow the same path.",
+  "keyPoints": [
+   "A flying school is the first in its region to train pilots on an all-electric aircraft.",
+   "About 50 minutes of endurance: used for early training (take-offs, landings, circuits).",
+   "Lessons about one third cheaper: cheaper energy and much less maintenance.",
+   "Quieter aircraft: fewer tensions with residents near the runway.",
+   "Limits: short endurance, conventional aircraft still needed later.",
+   "The aviation authority will review the results after one year."
+  ],
+  "questions": [
+   "Would you like to learn to fly on an electric aircraft? Why or why not?",
+   "What are the main obstacles to electric aviation for airlines?",
+   "How can airports reduce their impact on local residents?"
+  ],
+  "vocab": [
+   {
+    "en": "endurance",
+    "fr": "autonomie (de vol)"
+   },
+   {
+    "en": "circuit",
+    "fr": "tour de piste"
+   },
+   {
+    "en": "cross-country flight",
+    "fr": "vol de navigation"
+   },
+   {
+    "en": "to ease tensions",
+    "fr": "apaiser les tensions"
+   }
+  ],
+  "words": 164
+ },
+ {
+  "id": "b02",
+  "title": "Runway incident: preliminary report",
+  "voice": "M-US",
+  "text": "Investigators have published their preliminary report into a serious incident at a busy airport in southern Europe last month, when a passenger jet began its take-off roll while a maintenance vehicle was still crossing the far end of the runway. The pilots spotted the vehicle and rejected the take-off at high speed, stopping more than four hundred metres before it. Nobody was hurt. According to the report, the vehicle driver had been cleared to cross by a ground controller, while the tower controller, working on a different radio frequency, cleared the aircraft for take-off. Investigators say a warning system designed to detect conflicts on the runway was switched off at the time for a software update. They have recommended that the airport stop using separate frequencies for vehicles and aircraft on active runways, and that warning systems are never disabled without a temporary replacement procedure. The airport operator says it has already introduced the changes.",
+  "keyPoints": [
+   "A jet started its take-off roll while a vehicle was crossing the end of the runway.",
+   "The pilots rejected the take-off and stopped over 400 m before the vehicle; nobody was hurt.",
+   "The vehicle was cleared by the ground controller, the aircraft by the tower, on different frequencies.",
+   "A runway warning system was switched off for a software update.",
+   "Recommendations: one frequency on active runways, never disable warnings without a backup procedure.",
+   "The airport says the changes are already in place."
+  ],
+  "questions": [
+   "Why is it important for pilots and vehicle drivers to hear each other on the radio?",
+   "What does this incident teach us about technology and human error?",
+   "How should a pilot prepare for a rejected take-off?"
+  ],
+  "vocab": [
+   {
+    "en": "take-off roll",
+    "fr": "course au décollage"
+   },
+   {
+    "en": "to reject a take-off",
+    "fr": "interrompre le décollage"
+   },
+   {
+    "en": "to be cleared to",
+    "fr": "recevoir l'autorisation de"
+   },
+   {
+    "en": "preliminary report",
+    "fr": "rapport préliminaire"
+   }
+  ],
+  "words": 155
+ },
+ {
+  "id": "b03",
+  "title": "Short domestic flights banned",
+  "voice": "W-US",
+  "text": "Lawmakers in a central European country have voted to ban domestic flights on routes where the same journey can be made by train in under three hours. Supporters say the measure will cut carbon emissions and encourage investment in high-speed rail. The ban will affect five routes, which together carried around two million passengers last year. Airlines have criticised the decision, arguing that many travellers use these short flights to connect to long-haul services, and that they will simply drive to airports in neighbouring countries instead. Business groups are also worried that train timetables are not yet frequent enough, especially early in the morning. The government has promised to add more trains and to sell combined train-and-plane tickets, so that passengers who miss a connection because of a delayed train will be rebooked free of charge. The ban will come into force in eighteen months and will be reviewed after three years.",
+  "keyPoints": [
+   "Ban on domestic flights where the train takes less than three hours.",
+   "Aim: cut emissions and boost high-speed rail.",
+   "Five routes affected, about two million passengers last year.",
+   "Airlines: connecting passengers will drive to airports in neighbouring countries.",
+   "Business groups: not enough trains, especially early in the morning.",
+   "Government: more trains, combined tickets, free rebooking; in force in 18 months, review after 3 years."
+  ],
+  "questions": [
+   "Is banning short flights a good way to fight climate change?",
+   "How could such a measure affect pilots' careers?",
+   "For a 500-kilometre journey, do you prefer the train or the plane? Why?"
+  ],
+  "vocab": [
+   {
+    "en": "domestic flight",
+    "fr": "vol intérieur"
+   },
+   {
+    "en": "long-haul",
+    "fr": "long-courrier"
+   },
+   {
+    "en": "to come into force",
+    "fr": "entrer en vigueur"
+   },
+   {
+    "en": "to rebook",
+    "fr": "replacer sur un autre trajet"
+   }
+  ],
+  "words": 152
+ },
+ {
+  "id": "b04",
+  "title": "Student satellite to watch glaciers",
+  "voice": "M-GB",
+  "text": "A team of university students has launched a satellite no bigger than a shoebox that will monitor the melting of glaciers in the Alps. The tiny satellite, built for less than two hundred thousand euros, carries a camera able to measure changes in ice thickness of just a few centimetres. It was carried into orbit alongside dozens of other small satellites on a commercial rocket. The students spent three years designing and testing it, and they will now control it from a ground station on their campus. Scientists say the data will help predict water shortages in valleys that depend on glacier meltwater during the summer. The project leader admitted the team had been nervous during the launch, as a similar satellite built by the university two years ago stopped responding after only a week in space. This time, she said, the first signals had been received within an hour, and all systems were working normally.",
+  "keyPoints": [
+   "Students launched a shoebox-sized satellite to monitor Alpine glaciers.",
+   "Cost under 200,000 euros; its camera measures ice changes of a few centimetres.",
+   "Launched with dozens of other small satellites on a commercial rocket.",
+   "Three years of work; controlled from a ground station on campus.",
+   "Data will help predict summer water shortages in valleys.",
+   "A previous satellite failed after a week; this one sent signals within an hour."
+  ],
+  "questions": [
+   "Why is it useful to monitor glaciers from space?",
+   "Would you like to work on a space project? Why?",
+   "What can we learn from a failure like the first satellite?"
+  ],
+  "vocab": [
+   {
+    "en": "orbit",
+    "fr": "orbite"
+   },
+   {
+    "en": "meltwater",
+    "fr": "eau de fonte"
+   },
+   {
+    "en": "ground station",
+    "fr": "station sol"
+   },
+   {
+    "en": "ice thickness",
+    "fr": "épaisseur de glace"
+   }
+  ],
+  "words": 156
+ },
+ {
+  "id": "b05",
+  "title": "Shift workers underestimate fatigue",
+  "voice": "W-AU",
+  "text": "New research suggests that people who work irregular hours, such as nurses, factory workers and airline crews, may underestimate how tired they really are. Researchers asked more than six hundred shift workers to rate their own tiredness before taking a simple reaction-time test. Those who had slept less than six hours performed as badly as people who had drunk alcohol, yet most of them described themselves as only slightly tired. The authors say the results show why fatigue should be managed by rules and schedules rather than left to personal judgement. They recommend short naps of no more than twenty minutes during long night shifts, and avoiding caffeine in the last few hours before going to bed. Airline pilots' unions welcomed the study, saying it supports their call for stricter limits on consecutive night flights. Employers' organisations, however, said the sample was too small to justify changing the regulations.",
+  "keyPoints": [
+   "Shift workers (nurses, factory workers, airline crews) underestimate their tiredness.",
+   "600 workers rated their tiredness, then took a reaction-time test.",
+   "Under six hours of sleep: as bad as after alcohol, yet they felt only slightly tired.",
+   "Fatigue should be managed by rules and schedules, not personal judgement.",
+   "Advice: naps of 20 minutes maximum, no caffeine before bed.",
+   "Pilots' unions want stricter limits on night flights; employers say the sample is too small."
+  ],
+  "questions": [
+   "How do you manage fatigue when you study and work at the same time?",
+   "Why is fatigue particularly dangerous in aviation?",
+   "Should rules or individuals decide when someone is too tired to work?"
+  ],
+  "vocab": [
+   {
+    "en": "shift work",
+    "fr": "travail posté"
+   },
+   {
+    "en": "reaction time",
+    "fr": "temps de réaction"
+   },
+   {
+    "en": "to underestimate",
+    "fr": "sous-estimer"
+   },
+   {
+    "en": "consecutive",
+    "fr": "consécutif"
+   }
+  ],
+  "words": 149
+ },
+ {
+  "id": "b06",
+  "title": "Storm disrupts air and rail travel",
+  "voice": "M-US",
+  "text": "Hundreds of flights were cancelled or diverted yesterday as a powerful storm swept across the west of the country, bringing winds of up to one hundred and thirty kilometres per hour. At the main international airport, only one runway remained open for most of the afternoon because strong crosswinds made the other unsafe to use. Several aircraft had to abandon their approach and go around, and a few were diverted to airports more than three hundred kilometres away. Around fifteen thousand passengers spent the night in terminals or nearby hotels. The airport's director defended the decision to keep operating, saying that every landing had been carried out within the aircraft's limits and that pilots are trained precisely for these conditions. Rail services were also disrupted after trees fell on the tracks. Forecasters expect the wind to ease this morning, but warn of heavy rain and possible flooding in low-lying areas until the end of the week.",
+  "keyPoints": [
+   "A storm with winds up to 130 km/h led to hundreds of cancelled or diverted flights.",
+   "Only one runway open because of strong crosswinds.",
+   "Go-arounds, and diversions to airports over 300 km away.",
+   "About 15,000 passengers spent the night at the airport or in hotels.",
+   "The director: all landings within limits, pilots are trained for this.",
+   "Trains disrupted by fallen trees; wind easing, but rain and flooding until the end of the week."
+  ],
+  "questions": [
+   "What must a pilot take into account before landing in a strong crosswind?",
+   "Have you ever had to deal with bad weather as a pilot or as a passenger?",
+   "Should airports close more quickly during storms?"
+  ],
+  "vocab": [
+   {
+    "en": "crosswind",
+    "fr": "vent de travers"
+   },
+   {
+    "en": "to go around",
+    "fr": "remettre les gaz"
+   },
+   {
+    "en": "to divert",
+    "fr": "se dérouter"
+   },
+   {
+    "en": "low-lying areas",
+    "fr": "zones basses"
+   }
+  ],
+  "words": 156
+ },
+ {
+  "id": "b07",
+  "title": "Artificial intelligence in air traffic control",
+  "voice": "W-GB",
+  "text": "Air traffic controllers at a regional control centre have begun testing software that uses artificial intelligence to predict conflicts between aircraft up to twenty minutes in advance. The system analyses flight plans, weather data and the actual positions of aircraft, and then suggests changes of altitude or heading to the controller. The final decision, however, always remains with the human controller. During the first three months of the trial, the software correctly identified nine out of ten potential conflicts, but it also produced a large number of false alarms, which some controllers found distracting. The controllers' union says it supports the trial as long as the technology is used to reduce workload rather than to cut jobs. The project's managers believe the system could allow the centre to handle up to fifteen per cent more traffic without extra staff, which would help to reduce delays during the busy summer months.",
+  "keyPoints": [
+   "A control centre is testing AI that predicts conflicts up to 20 minutes ahead.",
+   "It uses flight plans, weather and aircraft positions, and suggests altitude or heading changes.",
+   "The human controller always takes the final decision.",
+   "Three months: 9 conflicts out of 10 detected, but many distracting false alarms.",
+   "The union supports it if it reduces workload, not jobs.",
+   "Up to 15% more traffic without extra staff, fewer summer delays."
+  ],
+  "questions": [
+   "Would you trust a computer to help separate aircraft? Why?",
+   "What are the risks of too many false alarms?",
+   "How will automation change the job of airline pilots?"
+  ],
+  "vocab": [
+   {
+    "en": "heading",
+    "fr": "cap"
+   },
+   {
+    "en": "workload",
+    "fr": "charge de travail"
+   },
+   {
+    "en": "false alarm",
+    "fr": "fausse alerte"
+   },
+   {
+    "en": "staff",
+    "fr": "personnel"
+   }
+  ],
+  "words": 150
+ },
+ {
+  "id": "b08",
+  "title": "New plant for sustainable aviation fuel",
+  "voice": "M-GB",
+  "text": "A new plant that turns used cooking oil and farm waste into aviation fuel has opened near a port in northern Europe. The company behind it says the plant will produce enough sustainable fuel each year to power around ten thousand flights between major European cities, if it is mixed with ordinary jet fuel. Sustainable fuels can reduce a flight's carbon emissions by up to eighty per cent over their full life cycle, but they currently cost between two and four times more than conventional kerosene. New rules will soon require airlines to use a growing share of these fuels, starting at two per cent and rising steadily over the next decades. Environmental groups welcomed the opening, but warned that there is not enough waste oil in the world to replace fossil fuel completely, and that reducing the number of flights remains necessary. Airlines say they need public support to keep ticket prices affordable.",
+  "keyPoints": [
+   "A plant now turns used cooking oil and farm waste into aviation fuel.",
+   "Enough for about 10,000 flights a year, when mixed with ordinary jet fuel.",
+   "Up to 80% fewer emissions over the life cycle, but two to four times the price of kerosene.",
+   "Rules will require a growing share, starting at 2%.",
+   "Environmental groups: not enough waste oil, fewer flights still needed.",
+   "Airlines want public support to keep tickets affordable."
+  ],
+  "questions": [
+   "Can sustainable fuels make flying green?",
+   "Who should pay for cleaner aviation: passengers, airlines or governments?",
+   "What can pilots do to reduce fuel consumption?"
+  ],
+  "vocab": [
+   {
+    "en": "life cycle",
+    "fr": "cycle de vie"
+   },
+   {
+    "en": "kerosene",
+    "fr": "kérosène"
+   },
+   {
+    "en": "share",
+    "fr": "part, proportion"
+   },
+   {
+    "en": "affordable",
+    "fr": "abordable"
+   }
+  ],
+  "words": 154
+ },
+ {
+  "id": "b09",
+  "title": "Airlines compete to recruit young pilots",
+  "voice": "W-US",
+  "text": "Airlines across the region are increasing their efforts to attract young people into the profession, as forecasts suggest that thousands of new pilots will be needed over the next decade. Several companies have launched sponsored training programmes, in which the airline pays part or all of the training costs in exchange for a commitment to work for the company for a number of years. Until now, the high cost of training, which can exceed one hundred thousand euros, has discouraged many talented candidates. Recruiters say they are looking not only for technical skills but also for teamwork, communication and the ability to stay calm under pressure. Only a small fraction of applicants pass the selection process, which usually includes aptitude tests, group exercises and interviews. Some experts warn, however, that the demand for pilots has gone up and down sharply in the past, and they advise candidates to keep a second qualification in case the market changes.",
+  "keyPoints": [
+   "Airlines want to attract young people: thousands of pilots needed in the next decade.",
+   "Sponsored programmes: the airline pays for training in exchange for years of commitment.",
+   "Training can cost over 100,000 euros, which discouraged many candidates.",
+   "Recruiters look for teamwork, communication and calm under pressure, not only technical skills.",
+   "Few applicants pass: aptitude tests, group exercises, interviews.",
+   "Experts: demand is cyclical, keep a second qualification."
+  ],
+  "questions": [
+   "Why do you want to become an airline pilot?",
+   "Which qualities matter most for a pilot, and why?",
+   "Is it wise to have a back-up plan? What is yours?"
+  ],
+  "vocab": [
+   {
+    "en": "sponsored training",
+    "fr": "formation financée"
+   },
+   {
+    "en": "commitment",
+    "fr": "engagement"
+   },
+   {
+    "en": "aptitude test",
+    "fr": "test d'aptitude"
+   },
+   {
+    "en": "applicant",
+    "fr": "candidat"
+   }
+  ],
+  "words": 157
+ },
+ {
+  "id": "b10",
+  "title": "Cabin crew strike this weekend",
+  "voice": "M-AU",
+  "text": "Passengers are being warned to expect disruption this weekend, after cabin crew at a major airline announced a forty-eight hour strike over pay and working conditions. The union says its members have not received a pay rise in line with inflation for three years, and that rosters have become increasingly unpredictable, with crews often informed of changes less than a day in advance. The airline says it has made a fair offer, including a five per cent pay increase, and accuses the union of putting the summer season at risk. Around four hundred flights are expected to be cancelled. Passengers whose flights are cancelled will be offered a refund or a seat on another flight, and may be entitled to compensation. Talks between both sides are due to resume on Thursday with the help of an independent mediator. Pilots are not involved in the dispute, but their representatives have expressed support for the cabin crew.",
+  "keyPoints": [
+   "Cabin crew at a major airline will strike for 48 hours this weekend.",
+   "Reasons: no pay rise in line with inflation for three years, unpredictable rosters.",
+   "The airline offered 5% and says the union puts the summer at risk.",
+   "About 400 flights should be cancelled.",
+   "Passengers: refund or another flight, possibly compensation.",
+   "Talks resume on Thursday with a mediator; pilots support the crew."
+  ],
+  "questions": [
+   "Why are predictable schedules important for flight crews?",
+   "How should an airline balance costs and working conditions?",
+   "As a captain, how would you deal with a crew affected by a labour dispute?"
+  ],
+  "vocab": [
+   {
+    "en": "cabin crew",
+    "fr": "personnel navigant commercial"
+   },
+   {
+    "en": "roster",
+    "fr": "planning, tableau de service"
+   },
+   {
+    "en": "mediator",
+    "fr": "médiateur"
+   },
+   {
+    "en": "dispute",
+    "fr": "conflit social"
+   }
+  ],
+  "words": 155
+ },
+ {
+  "id": "b11",
+  "title": "Camera to detect volcanic ash",
+  "voice": "W-GB",
+  "text": "Scientists have developed a new camera that allows aircraft to detect clouds of volcanic ash up to one hundred kilometres ahead. Volcanic ash is a serious danger for aviation: it can damage engines, block sensors and scratch cockpit windows, and it is often invisible on weather radar. The camera works by measuring infrared light, which ash particles absorb and emit differently from water droplets or ice. During test flights near an active volcano, the device gave pilots enough warning to change course with several minutes to spare. The researchers say that, combined with satellite data, the system could reduce the need to close large areas of airspace, as happened in Europe in 2010, when an eruption grounded around one hundred thousand flights. Manufacturers are now studying whether the camera can be installed on commercial airliners, but they say certification could take several years.",
+  "keyPoints": [
+   "A new camera detects volcanic ash up to 100 km ahead.",
+   "Ash damages engines, blocks sensors, scratches windows, and is often invisible on radar.",
+   "It works with infrared light, which ash absorbs and emits differently.",
+   "Test flights: minutes of warning to change course.",
+   "With satellite data, it could avoid big airspace closures like in 2010 (about 100,000 flights grounded).",
+   "Manufacturers are studying it, but certification will take years."
+  ],
+  "questions": [
+   "What should a pilot do if they suspect they are flying into volcanic ash?",
+   "Was it right to close European airspace in 2010?",
+   "Which new technology would you like to see in cockpits?"
+  ],
+  "vocab": [
+   {
+    "en": "volcanic ash",
+    "fr": "cendres volcaniques"
+   },
+   {
+    "en": "airspace",
+    "fr": "espace aérien"
+   },
+   {
+    "en": "to ground",
+    "fr": "clouer au sol"
+   },
+   {
+    "en": "to spare",
+    "fr": "de marge (with time to spare)"
+   }
+  ],
+  "words": 143
+ },
+ {
+  "id": "b12",
+  "title": "Drones close an airport",
+  "voice": "M-US",
+  "text": "Flights at a medium-sized airport were suspended for nearly two hours on Sunday evening after several drones were spotted close to the runway. Eleven arriving aircraft were placed in holding patterns, and six were eventually diverted to other airports. Police say they are still searching for the operators, who could face prison if found guilty of endangering aircraft. Flying a drone within five kilometres of an airport without permission is illegal, but officials admit that the rule is difficult to enforce. The airport recently tested a detection system that can locate both the drone and the person controlling it, but the equipment was not yet in permanent use. A pilots' association said that a collision with even a small drone could crack a windscreen or damage an engine, and called on the government to make registration and training compulsory for all drone users, including those flying for leisure.",
+  "keyPoints": [
+   "Flights suspended for nearly two hours after drones were seen near the runway.",
+   "Eleven aircraft in holding patterns, six diverted.",
+   "Police are looking for the operators, who could go to prison.",
+   "Drones are banned within 5 km of an airport, but the rule is hard to enforce.",
+   "A detection system was tested but is not in permanent use yet.",
+   "Pilots: even a small drone is dangerous; they want compulsory registration and training."
+  ],
+  "questions": [
+   "How could airports better protect themselves against drones?",
+   "Should leisure drone users need a licence, like pilots?",
+   "What would you do as a pilot if you saw a drone during the approach?"
+  ],
+  "vocab": [
+   {
+    "en": "holding pattern",
+    "fr": "circuit d'attente"
+   },
+   {
+    "en": "to enforce",
+    "fr": "faire respecter"
+   },
+   {
+    "en": "compulsory",
+    "fr": "obligatoire"
+   },
+   {
+    "en": "windscreen",
+    "fr": "pare-brise"
+   }
+  ],
+  "words": 148
+ }
+]

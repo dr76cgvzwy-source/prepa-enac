@@ -1,0 +1,146 @@
+[
+ {
+  "id": "presentation",
+  "theme": "Présentation",
+  "question": "Présentez-vous en 2 minutes.",
+  "conseils": "Trois temps : qui vous êtes (formation, alternance), votre parcours aéronautique, ce qui vous mène à l’ENAC. Finissez par une phrase d’ouverture. Visez 1 min 45 à 2 min, sans réciter.",
+  "pistes": "Formation, expérience professionnelle (alternance…), parcours aéronautique (licence, heures de vol, niveau d’anglais FCL.055), sport et activités d’équipe.",
+  "duree": 120,
+  "brief": true
+ },
+ {
+  "id": "pourquoi-pilote",
+  "theme": "Motivation",
+  "question": "Pourquoi voulez-vous devenir pilote de ligne ?",
+  "conseils": "Partez d’éléments vécus (premier vol, formation PPL, vols comme commandant de bord). Dites ce qui vous attire dans le métier (responsabilité, travail en équipage, rigueur) et montrez que vous en connaissez les contraintes (horaires décalés, découchers, contrôles réguliers).",
+  "pistes": "Votre expérience de vol (licence, heures, vols comme commandant de bord) et ce qu’elle vous a appris.",
+  "duree": 120,
+  "brief": true
+ },
+ {
+  "id": "pourquoi-enac",
+  "theme": "Motivation",
+  "question": "Pourquoi l’ENAC et la voie EPL/U ?",
+  "conseils": "Montrez que vous connaissez la formation : déroulement, durée, débouchés. Vérifiez ces informations sur le site de l’ENAC et dans la notice avant l’entretien. Reliez-les à votre parcours universitaire.",
+  "pistes": null,
+  "duree": 90,
+  "brief": true
+ },
+ {
+  "id": "decision-cdb",
+  "theme": "Aviation",
+  "question": "Racontez une décision que vous avez prise en vol comme commandant de bord.",
+  "conseils": "Méthode STAR : Situation, Tâche, Action, Résultat. Montrez la prise d’information, les options envisagées, la marge de sécurité retenue, puis ce que vous en avez appris.",
+  "pistes": "Un vol précis : situation, options envisagées, décision, résultat, ce que vous en retenez.",
+  "duree": 150,
+  "brief": true
+ },
+ {
+  "id": "incident",
+  "theme": "Aviation",
+  "question": "Parlez-nous d’un incident ou d’un accident aérien que vous avez lu récemment (par exemple sur The Aviation Herald).",
+  "conseils": "Résumé factuel, causes probables, facteurs humains, enseignements pour votre propre pratique. Ne jugez pas l’équipage. Choisissez un cas récent et préparez-en deux.",
+  "pistes": null,
+  "duree": 150,
+  "brief": true
+ },
+ {
+  "id": "mobilite",
+  "theme": "Personnalité",
+  "question": "Êtes-vous prêt à être mobile (déménager, découcher, horaires décalés) ?",
+  "conseils": "Réponse claire et réaliste, avec des exemples d’adaptation déjà vécus (alternance entre deux lieux, rythme travail et études).",
+  "pistes": "Vos expériences de mobilité ou d’horaires contraignants (études, alternance, déplacements).",
+  "duree": 90,
+  "brief": true
+ },
+ {
+  "id": "role-equipe",
+  "theme": "Équipe",
+  "question": "Quel rôle prenez-vous habituellement dans une équipe ?",
+  "conseils": "Un rôle précis avec un exemple concret. Montrez que vous savez aussi vous effacer, écouter et soutenir les autres.",
+  "pistes": "Sport collectif, travail en équipe au travail ou en club.",
+  "duree": 120,
+  "brief": true
+ },
+ {
+  "id": "qualites-defaut",
+  "theme": "Personnalité",
+  "question": "Citez trois qualités et un défaut, avec un exemple pour chacun.",
+  "conseils": "Des qualités utiles au métier (rigueur, calme, communication), chacune prouvée par un fait. Un vrai défaut, avec ce que vous faites pour le corriger.",
+  "pistes": null,
+  "duree": 120,
+  "brief": false
+ },
+ {
+  "id": "echec",
+  "theme": "Personnalité",
+  "question": "Racontez un échec et ce que vous en avez appris.",
+  "conseils": "Un échec réel, assumé sans dramatiser. L’essentiel est la suite : analyse, changement de méthode, résultat.",
+  "pistes": null,
+  "duree": 120,
+  "brief": false
+ },
+ {
+  "id": "stress",
+  "theme": "Personnalité",
+  "question": "Comment gérez-vous le stress ? Donnez un exemple.",
+  "conseils": "Une situation précise (examen, vol, travail), ce que vous avez ressenti, ce que vous avez fait (méthode, priorités, respiration, check-list) et le résultat.",
+  "pistes": null,
+  "duree": 120,
+  "brief": false
+ },
+ {
+  "id": "desaccord",
+  "theme": "Équipe",
+  "question": "Décrivez un désaccord avec un collègue ou un coéquipier, et comment vous l’avez réglé.",
+  "conseils": "Restez factuel et respectueux. Montrez l’écoute, la recherche d’une solution commune et ce que vous referiez autrement.",
+  "pistes": null,
+  "duree": 120,
+  "brief": false
+ },
+ {
+  "id": "parcours-pro",
+  "theme": "Parcours",
+  "question": "En quoi votre parcours professionnel (alternance, emploi) vous prépare-t-il au métier de pilote ?",
+  "conseils": "Faites le lien entre procédures d’étalonnage, traçabilité et normes d’une part, check-lists, rigueur et respect des procédures en vol d’autre part. Un exemple concret vaut mieux qu’une liste.",
+  "pistes": "Rigueur, procédures, traçabilité, travail en équipe : ce que votre métier ou votre alternance vous a appris.",
+  "duree": 120,
+  "brief": false
+ },
+ {
+  "id": "plan-b",
+  "theme": "Parcours",
+  "question": "Que ferez-vous si vous n’êtes pas admis cette année ?",
+  "conseils": "Un plan B réfléchi, sans paraître démotivé : il montre la maturité, pas un manque d’envie.",
+  "pistes": null,
+  "duree": 90,
+  "brief": false
+ },
+ {
+  "id": "crm",
+  "theme": "Aviation",
+  "question": "Qu’est-ce que le CRM (Crew Resource Management) et pourquoi est-ce important ?",
+  "conseils": "Définition simple : communication, partage des tâches, prise de décision, conscience de la situation, gestion de la charge de travail. Ajoutez un exemple vécu ou lu.",
+  "pistes": null,
+  "duree": 120,
+  "brief": false
+ },
+ {
+  "id": "procedure-initiative",
+  "theme": "Aviation",
+  "question": "Respecter une procédure ou prendre une initiative : comment choisir ?",
+  "conseils": "Les procédures sont la règle ; l’initiative intervient quand la situation n’est pas couverte, et elle se décide en équipage. Illustrez par un exemple.",
+  "pistes": null,
+  "duree": 120,
+  "brief": false
+ },
+ {
+  "id": "carriere",
+  "theme": "Motivation",
+  "question": "Comment voyez-vous votre carrière dans 10 ou 15 ans ?",
+  "conseils": "Une ambition réaliste (progression vers commandant de bord, compétences à acquérir), sans prétention.",
+  "pistes": null,
+  "duree": 90,
+  "brief": false
+ }
+]

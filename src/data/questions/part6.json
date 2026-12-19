@@ -1,0 +1,377 @@
+{
+ "items": [
+  {
+   "id": "p6-01",
+   "part": 6,
+   "difficulty": 1,
+   "theme": "Note de service",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "title": "To: All staff — From: Facilities Office — Subject: North parking lot closure",
+     "text": "Please be advised that the north parking lot will be closed from Monday, May 12, to Wednesday, May 14, while it is being {{1}}. During this period, employees are asked to park in the south lot or at the City Center garage on Elm Street. {{2}} Parking at the garage will be free of charge for staff members who show their company badge at the entrance.\n\nWe {{3}} for any inconvenience this may cause. If you have any questions, please contact the facilities office {{4}} extension 2245."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p6-01-q1",
+     "options": [
+      "resurfacing",
+      "resurfaced",
+      "resurface",
+      "resurfaces"
+     ],
+     "answer": 1,
+     "explanation": "Passif progressif : is being + participe passé (le parking est en train d’être refait).",
+     "focus": "passif progressif"
+    },
+    {
+     "id": "p6-01-q2",
+     "options": [
+      "Our cafeteria will serve breakfast from 7 a.m.",
+      "Thank you for attending last week’s safety training.",
+      "The new parking lot opened last year.",
+      "Please note that spaces in the south lot are limited, so arriving early is recommended."
+     ],
+     "answer": 3,
+     "explanation": "La phrase doit rester dans le sujet du stationnement pendant les travaux : les places limitées du parking sud complètent les consignes.",
+     "focus": "insertion de phrase"
+    },
+    {
+     "id": "p6-01-q3",
+     "options": [
+      "apologizing",
+      "apology",
+      "apologize",
+      "apologetic"
+     ],
+     "answer": 2,
+     "explanation": "Après le sujet « We », il faut un verbe conjugué : we apologize for…",
+     "focus": "verbe"
+    },
+    {
+     "id": "p6-01-q4",
+     "options": [
+      "on",
+      "by",
+      "at",
+      "in"
+     ],
+     "answer": 2,
+     "explanation": "On contacte quelqu’un « at » un numéro ou un poste (at extension 2245).",
+     "focus": "préposition"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "to resurface",
+     "fr": "refaire le revêtement"
+    },
+    {
+     "en": "please be advised that",
+     "fr": "veuillez noter que"
+    }
+   ]
+  },
+  {
+   "id": "p6-02",
+   "part": 6,
+   "difficulty": 1,
+   "theme": "Annonce commerciale",
+   "passages": [
+    {
+     "kind": "annonce",
+     "title": "Brennan’s Bakery — Grand Opening",
+     "text": "Brennan’s Bakery is proud to announce the {{1}} of our second location at 45 Harbor Road on Saturday, June 7. To celebrate, every customer will receive a free coffee with any pastry purchased during the opening weekend. {{2}}\n\nOur new shop is larger than our original store and includes a seating area for up to forty people, making it the perfect place to meet friends or work {{3}} a laptop. Like our first bakery, the Harbor Road location will offer bread baked fresh every morning using locally {{4}} ingredients."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p6-02-q1",
+     "options": [
+      "opener",
+      "opening",
+      "open",
+      "opened"
+     ],
+     "answer": 1,
+     "explanation": "Après « the » et avant « of », il faut un nom : the opening (l’ouverture).",
+     "focus": "nom"
+    },
+    {
+     "id": "p6-02-q2",
+     "options": [
+      "In addition, the first fifty customers will receive a reusable bakery bag.",
+      "Applications for the position of head baker are now closed.",
+      "Please return any damaged items within 30 days.",
+      "Unfortunately, the store will be closed for renovations."
+     ],
+     "answer": 0,
+     "explanation": "« In addition » enchaîne naturellement avec l’offre de bienvenue (café offert) : une deuxième offre.",
+     "focus": "insertion de phrase"
+    },
+    {
+     "id": "p6-02-q3",
+     "options": [
+      "with",
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 3,
+     "explanation": "On travaille « on a laptop / on a computer ».",
+     "focus": "préposition"
+    },
+    {
+     "id": "p6-02-q4",
+     "options": [
+      "sourced",
+      "sources",
+      "source",
+      "sourcing"
+     ],
+     "answer": 0,
+     "explanation": "« locally sourced ingredients » : ingrédients d’origine locale (participe passé à valeur d’adjectif).",
+     "focus": "participe passé"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "pastry",
+     "fr": "viennoiserie, pâtisserie"
+    },
+    {
+     "en": "locally sourced",
+     "fr": "d’origine locale"
+    }
+   ]
+  },
+  {
+   "id": "p6-03",
+   "part": 6,
+   "difficulty": 2,
+   "theme": "Lettre / service client",
+   "passages": [
+    {
+     "kind": "lettre",
+     "title": "Dear Mr. Okafor,",
+     "text": "Thank you for your letter of March 3 regarding the delay in the delivery of your dining table. We sincerely regret that your order did not arrive on the date we had {{1}}.\n\nThe delay was caused by an unexpected shortage of oak wood at our supplier’s sawmill. {{2}} Your table is now being finished in our workshop and will be delivered on Friday, March 21.\n\nTo compensate you for the inconvenience, we have {{3}} a 10% refund to your credit card. We value your business and hope you will continue to shop with us.\n\n{{4}},\nLena Ortiz\nCustomer Relations Manager"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p6-03-q1",
+     "options": [
+      "promise",
+      "promising",
+      "promises",
+      "promised"
+     ],
+     "answer": 3,
+     "explanation": "« we had promised » : past perfect (had + participe passé).",
+     "focus": "past perfect"
+    },
+    {
+     "id": "p6-03-q2",
+     "options": [
+      "We have since found an alternative supplier to prevent this from happening again.",
+      "Please return the table in its original packaging.",
+      "Oak is a popular choice for kitchen cabinets.",
+      "Our showroom will be closed on public holidays."
+     ],
+     "answer": 0,
+     "explanation": "Après l’explication du problème (pénurie chez le fournisseur), on indique la solution trouvée.",
+     "focus": "insertion de phrase"
+    },
+    {
+     "id": "p6-03-q3",
+     "options": [
+      "issuer",
+      "issue",
+      "issuing",
+      "issued"
+     ],
+     "answer": 3,
+     "explanation": "Present perfect : have + participe passé (we have issued a refund = nous avons émis un remboursement).",
+     "focus": "present perfect"
+    },
+    {
+     "id": "p6-03-q4",
+     "options": [
+      "Sincerity",
+      "Sincere",
+      "Sincerely",
+      "Sincerest"
+     ],
+     "answer": 2,
+     "explanation": "Formule de politesse finale d’une lettre : « Sincerely, ».",
+     "focus": "formule de lettre"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "shortage",
+     "fr": "pénurie"
+    },
+    {
+     "en": "to issue a refund",
+     "fr": "effectuer un remboursement"
+    },
+    {
+     "en": "sawmill",
+     "fr": "scierie"
+    }
+   ]
+  },
+  {
+   "id": "p6-04",
+   "part": 6,
+   "difficulty": 2,
+   "theme": "Note de service RH",
+   "passages": [
+    {
+     "kind": "note de service",
+     "title": "To: All employees — From: Human Resources — Re: Updated remote-work policy",
+     "text": "Starting October 1, employees in eligible positions may work from home up to two days per week. {{1}}, requests must first be approved by your direct supervisor.\n\nTo apply, complete the form available on the intranet and submit it at least two weeks {{2}} your planned start date. Employees working remotely are expected to be {{3}} by phone and e-mail during regular business hours. {{4}}\n\nWe believe this new policy will help staff balance their professional and personal lives."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p6-04-q1",
+     "options": [
+      "For example",
+      "Similarly",
+      "However",
+      "Therefore"
+     ],
+     "answer": 2,
+     "explanation": "On introduit une restriction à l’autorisation qui précède : However (cependant).",
+     "focus": "connecteur"
+    },
+    {
+     "id": "p6-04-q2",
+     "options": [
+      "since",
+      "before",
+      "after",
+      "until"
+     ],
+     "answer": 1,
+     "explanation": "Le formulaire doit être envoyé deux semaines AVANT la date de début.",
+     "focus": "préposition"
+    },
+    {
+     "id": "p6-04-q3",
+     "options": [
+      "reached",
+      "reachable",
+      "reaching",
+      "reach"
+     ],
+     "answer": 1,
+     "explanation": "Après « to be », il faut un adjectif : reachable (joignable).",
+     "focus": "adjectif"
+    },
+    {
+     "id": "p6-04-q4",
+     "options": [
+      "Remote work has been banned in all departments.",
+      "Managers will review the policy after six months to evaluate its effectiveness.",
+      "The cafeteria menu changes every week.",
+      "The office will be repainted in October."
+     ],
+     "answer": 1,
+     "explanation": "Seule cette phrase parle encore de la politique de télétravail. La dernière contredit le texte.",
+     "focus": "insertion de phrase"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "eligible",
+     "fr": "éligible, admissible"
+    },
+    {
+     "en": "supervisor",
+     "fr": "responsable hiérarchique"
+    },
+    {
+     "en": "reachable",
+     "fr": "joignable"
+    }
+   ]
+  },
+  {
+   "id": "p6-05",
+   "part": 6,
+   "difficulty": 3,
+   "theme": "Article de presse",
+   "passages": [
+    {
+     "kind": "article",
+     "title": "Westbridge Airport to Add New Terminal",
+     "text": "Westbridge Airport announced on Tuesday that construction of a third terminal will begin next spring. The project, {{1}} is expected to cost $450 million, will increase the airport’s capacity by eight million passengers per year. {{2}}\n\nAirport officials say the new terminal will feature automated check-in kiosks and a larger security area to reduce waiting times. The design also includes solar panels on the roof, which will {{3}} about a third of the building’s electricity.\n\nConstruction is scheduled to be completed in four years, {{4}} some residents worry about increased noise from additional flights."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p6-05-q1",
+     "options": [
+      "which",
+      "that",
+      "what",
+      "who"
+     ],
+     "answer": 0,
+     "explanation": "Relative non déterminative (entre virgules) pour une chose : which. « that » est impossible après une virgule.",
+     "focus": "pronom relatif"
+    },
+    {
+     "id": "p6-05-q2",
+     "options": [
+      "Last year, the airport handled a record 21 million passengers.",
+      "The airline’s new uniforms were designed by a local artist.",
+      "Westbridge is famous for its historic cathedral.",
+      "The terminal will be demolished next year."
+     ],
+     "answer": 0,
+     "explanation": "Après l’annonce de la hausse de capacité, un chiffre de fréquentation actuel justifie le projet.",
+     "focus": "insertion de phrase"
+    },
+    {
+     "id": "p6-05-q3",
+     "options": [
+      "generation",
+      "generate",
+      "generator",
+      "generative"
+     ],
+     "answer": 1,
+     "explanation": "Après « will », base verbale : generate (produire).",
+     "focus": "verbe"
+    },
+    {
+     "id": "p6-05-q4",
+     "options": [
+      "so",
+      "although",
+      "because of",
+      "despite"
+     ],
+     "answer": 1,
+     "explanation": "Opposition entre deux propositions : although + sujet + verbe. « despite » serait suivi d’un nom.",
+     "focus": "conjonction"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "to feature",
+     "fr": "comporter, être équipé de"
+    },
+    {
+     "en": "check-in kiosk",
+     "fr": "borne d’enregistrement"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "items": [
+    { "id": "p4-01", "part": 4, "difficulty": 1, "theme": "Annonce aéroport",
+      "audio": [{ "v": "W-GB", "t": "Attention, please. This is an announcement for passengers on Skyline Airways flight two oh seven to Barcelona. Due to a late-arriving aircraft, the departure gate has been changed from gate B twelve to gate C four. Boarding will now begin at three forty-five p.m., about thirty minutes later than scheduled. Passengers requiring special assistance are invited to go to the gate first. We apologize for the inconvenience, and we thank you for your patience. As a gesture of goodwill, passengers may collect a ten-euro meal voucher at the information desk next to gate C one." }],
+      "questions": [
+        { "id": "p4-01-q1", "prompt": "What is the purpose of the announcement?", "options": ["To announce a gate change", "To cancel a flight", "To ask passengers to check in", "To advertise a restaurant"], "answer": 0, "explanation": "« the departure gate has been changed from gate B12 to gate C4 ».", "focus": "sujet" },
+        { "id": "p4-01-q2", "prompt": "What time will boarding begin?", "options": ["3:15 p.m.", "3:30 p.m.", "3:45 p.m.", "4:15 p.m."], "answer": 2, "explanation": "« Boarding will now begin at 3:45 p.m. ».", "focus": "détail chiffré" },
+        { "id": "p4-01-q3", "prompt": "What can passengers get at the information desk?", "options": ["A new boarding pass", "A meal voucher", "A seat upgrade", "A map of the airport"], "answer": 1, "explanation": "« passengers may collect a ten-euro meal voucher at the information desk ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "boarding", "fr": "embarquement" }, { "en": "meal voucher", "fr": "bon repas" }, { "en": "gesture of goodwill", "fr": "geste commercial" }] },
+
+    { "id": "p4-02", "part": 4, "difficulty": 1, "theme": "Message téléphonique",
+      "audio": [{ "v": "M-US", "t": "Hello, Ms. Carter, this is Daniel from Brightway Auto Repair. I'm calling about your car. We've finished the brake inspection, and the good news is that the brakes are in good condition. However, our mechanic noticed that two of your tires are quite worn and should be replaced soon. We have them in stock, and we could replace them today for one hundred and eighty dollars, including installation. If you'd like us to do that, please call me back before four o'clock so the car is ready by closing time. Otherwise, you can pick it up any time after two. Our number is five five five, oh one four three." }],
+      "questions": [
+        { "id": "p4-02-q1", "prompt": "Why is the speaker calling?", "options": ["To report on a car inspection", "To schedule an appointment", "To offer a job", "To confirm a payment"], "answer": 0, "explanation": "Il donne le résultat du contrôle des freins.", "focus": "sujet" },
+        { "id": "p4-02-q2", "prompt": "What does the speaker recommend?", "options": ["Repairing the brakes", "Buying new tires", "Renting a car", "Washing the car"], "answer": 1, "explanation": "Les freins sont en bon état ; ce sont deux pneus usés qu'il faut remplacer.", "focus": "recommandation" },
+        { "id": "p4-02-q3", "prompt": "Why should the listener call back before four o'clock?", "options": ["To get a discount", "To speak to a mechanic", "So the work can be finished today", "Because the shop closes at four"], "answer": 2, "explanation": "« so the car is ready by closing time » : pour que le travail soit fini aujourd'hui.", "focus": "cause" }
+      ],
+      "vocab": [{ "en": "worn (tires)", "fr": "usés (pneus)" }, { "en": "brakes", "fr": "freins" }] },
+
+    { "id": "p4-03", "part": 4, "difficulty": 1, "theme": "Publicité",
+      "audio": [{ "v": "W-AU", "t": "Are you tired of spending hours in traffic? Then it's time to discover CityCycle, the city's new bike-sharing service. With more than two hundred stations across town, there's always a bike near you. Simply download our app, scan the code on any bike, and you're ready to go. Monthly memberships cost just fifteen dollars, and this month, new members get their first month free. Our electric bikes make even the steepest hills easy. So why wait? Visit citycycle dot com today and join the thousands of commuters who've already made the switch." }],
+      "questions": [
+        { "id": "p4-03-q1", "prompt": "What is being advertised?", "options": ["A car rental agency", "A bicycle-sharing service", "A bus company", "A fitness center"], "answer": 1, "explanation": "« CityCycle, the city's new bike-sharing service ».", "focus": "sujet" },
+        { "id": "p4-03-q2", "prompt": "How can listeners start using the service?", "options": ["By visiting a store", "By calling a number", "By using a mobile application", "By buying a ticket"], "answer": 2, "explanation": "« Simply download our app, scan the code ».", "focus": "détail" },
+        { "id": "p4-03-q3", "prompt": "What special offer is mentioned?", "options": ["A free first month", "A free helmet", "A discount on electric bikes", "Free parking"], "answer": 0, "explanation": "« new members get their first month free ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "commuter", "fr": "personne qui fait le trajet domicile-travail" }, { "en": "steep", "fr": "raide, en pente forte" }] },
+
+    { "id": "p4-04", "part": 4, "difficulty": 2, "theme": "Journal radio",
+      "audio": [{ "v": "M-GB", "t": "In business news, Northfield Motors announced this morning that it will build a new factory just outside Leeds. The plant, which is expected to open in two years, will produce electric vans and create around twelve hundred jobs. Company officials said the location was chosen because of its excellent rail connections and the availability of skilled workers in the region. Local leaders welcomed the news, although some residents have expressed concerns about increased truck traffic on nearby roads. A public meeting on the project will be held at Leeds City Hall next Thursday evening." }],
+      "questions": [
+        { "id": "p4-04-q1", "prompt": "What is the news report mainly about?", "options": ["A new factory", "A rail strike", "A car sale", "An election"], "answer": 0, "explanation": "Northfield Motors va construire une nouvelle usine près de Leeds.", "focus": "sujet" },
+        { "id": "p4-04-q2", "prompt": "Why was the location chosen?", "options": ["Low taxes", "Good transport links", "Cheap land", "Government funding"], "answer": 1, "explanation": "« excellent rail connections » = bonnes liaisons de transport (et main-d'œuvre qualifiée).", "focus": "reformulation" },
+        { "id": "p4-04-q3", "prompt": "What will happen next Thursday?", "options": ["A factory will open.", "Vans will be delivered.", "A public meeting will take place.", "Roads will be closed."], "answer": 2, "explanation": "« A public meeting on the project will be held at Leeds City Hall next Thursday ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "plant", "fr": "usine" }, { "en": "skilled workers", "fr": "main-d'œuvre qualifiée" }, { "en": "to express concerns", "fr": "exprimer des inquiétudes" }] },
+
+    { "id": "p4-05", "part": 4, "difficulty": 1, "theme": "Visite guidée",
+      "audio": [{ "v": "W-US", "t": "Welcome to the Harbor Maritime Museum. My name is Olivia, and I'll be your guide this morning. Our tour will last about an hour and a half. We'll start here in the main hall, where you can see a full-size model of a nineteenth-century fishing boat. Then we'll go upstairs to the navigation gallery, which has some of the oldest maps in the country. Please note that photography is allowed everywhere except in the map room, because the flash can damage the documents. At the end of the tour, you're welcome to visit our gift shop, where museum members receive a fifteen percent discount." }],
+      "questions": [
+        { "id": "p4-05-q1", "prompt": "Where most likely are the listeners?", "options": ["On a boat", "At a museum", "In a library", "At a harbor office"], "answer": 1, "explanation": "« Welcome to the Harbor Maritime Museum ».", "focus": "lieu" },
+        { "id": "p4-05-q2", "prompt": "What are listeners asked not to do in the map room?", "options": ["Eat or drink", "Touch the maps", "Take photographs", "Speak loudly"], "answer": 2, "explanation": "« photography is allowed everywhere except in the map room ».", "focus": "détail" },
+        { "id": "p4-05-q3", "prompt": "Who can receive a discount?", "options": ["Students", "Senior citizens", "Groups of ten or more", "Museum members"], "answer": 3, "explanation": "« museum members receive a fifteen percent discount ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "gift shop", "fr": "boutique de souvenirs" }, { "en": "to damage", "fr": "abîmer" }] },
+
+    { "id": "p4-06", "part": 4, "difficulty": 2, "theme": "Réunion interne",
+      "audio": [{ "v": "M-CA", "t": "Good morning, everyone. Before we start, I have an announcement. As you know, our customer satisfaction scores dropped slightly last quarter, mainly because of long waiting times on the phone. To address this, we're introducing a new online chat service next month. Customers will be able to contact us directly from our website. Six of you will be trained to handle the chat, and the training will take place next Tuesday and Wednesday. If you're interested, please let your team leader know by Friday. I think this will make a real difference for our customers." }],
+      "questions": [
+        { "id": "p4-06-q1", "prompt": "What problem does the speaker mention?", "options": ["Low sales", "Long phone wait times", "A website error", "High staff turnover"], "answer": 1, "explanation": "« long waiting times on the phone ».", "focus": "problème" },
+        { "id": "p4-06-q2", "prompt": "What will the company introduce next month?", "options": ["A customer survey", "A training center", "An online chat service", "A new phone system"], "answer": 2, "explanation": "« we're introducing a new online chat service next month ».", "focus": "détail" },
+        { "id": "p4-06-q3", "prompt": "What are interested listeners asked to do?", "options": ["Contact their team leader", "Fill out a form", "Attend a meeting on Friday", "Visit the website"], "answer": 0, "explanation": "« please let your team leader know by Friday ». Vendredi est la date limite, pas une réunion.", "focus": "demande" }
+      ],
+      "vocab": [{ "en": "to address (a problem)", "fr": "traiter, résoudre (un problème)" }, { "en": "staff turnover", "fr": "rotation du personnel" }] },
+
+    { "id": "p4-07", "part": 4, "difficulty": 2, "theme": "Info trafic",
+      "audio": [{ "v": "W-US", "t": "This is Karen Wilson with your eight o'clock traffic update. If you're heading downtown on Highway nine, expect delays of up to twenty minutes because of road work near the Pine Street exit. One lane will be closed until the end of the week. Drivers are advised to take Route fourteen instead. Meanwhile, the Central Bridge has reopened after this morning's accident, and traffic is moving normally again. And don't forget that the city marathon takes place this Sunday, so several streets in the city center will be closed from six a.m. to two p.m. Stay tuned for the weather after this short break." }],
+      "questions": [
+        { "id": "p4-07-q1", "prompt": "What is causing delays on Highway 9?", "options": ["An accident", "Road work", "Bad weather", "A sports event"], "answer": 1, "explanation": "« because of road work near the Pine Street exit ». L'accident concernait le pont, désormais rouvert.", "focus": "cause" },
+        { "id": "p4-07-q2", "prompt": "What are drivers advised to do?", "options": ["Leave earlier", "Use public transportation", "Take a different route", "Avoid the bridge"], "answer": 2, "explanation": "« Drivers are advised to take Route 14 instead ».", "focus": "conseil" },
+        { "id": "p4-07-q3", "prompt": "What will happen on Sunday?", "options": ["A bridge will close.", "A marathon will take place.", "A new road will open.", "Highway 9 will reopen."], "answer": 1, "explanation": "« the city marathon takes place this Sunday ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "lane", "fr": "voie" }, { "en": "stay tuned", "fr": "restez à l'écoute" }] },
+
+    { "id": "p4-08", "part": 4, "difficulty": 3, "theme": "Discours",
+      "audio": [{ "v": "W-GB", "t": "Thank you all for coming tonight to celebrate Robert Hall's retirement. Robert joined our company thirty-two years ago as a junior engineer, and he went on to lead our research department for over a decade. Many of our best-selling products, including the Aria water filter, were developed under his leadership. Robert, I know you didn't want a big party. Well, I'm afraid you're outnumbered tonight! Before we eat, Robert's team has prepared a short video with messages from colleagues around the world. Let's watch it now." }],
+      "questions": [
+        { "id": "p4-08-q1", "prompt": "What is the purpose of the event?", "options": ["To launch a product", "To celebrate a retirement", "To welcome a new employee", "To present an award to a customer"], "answer": 1, "explanation": "« to celebrate Robert Hall's retirement » (départ à la retraite).", "focus": "sujet" },
+        { "id": "p4-08-q2", "prompt": "What does the speaker mean when she says, \"I'm afraid you're outnumbered tonight\"?", "options": ["The room is too crowded.", "Robert's team is small.", "Most people preferred to celebrate.", "Not enough food was ordered."], "answer": 2, "explanation": "Robert ne voulait pas de fête, mais il est « en minorité » : les autres ont voulu la faire.", "focus": "intention" },
+        { "id": "p4-08-q3", "prompt": "What will the listeners do next?", "options": ["Eat dinner", "Watch a video", "Listen to Robert's speech", "Visit the research department"], "answer": 1, "explanation": "« Before we eat, … a short video … Let's watch it now ». Le repas vient après.", "focus": "action suivante" }
+      ],
+      "vocab": [{ "en": "retirement", "fr": "départ à la retraite" }, { "en": "to be outnumbered", "fr": "être en minorité" }] },
+
+    { "id": "p4-09", "part": 4, "difficulty": 1, "theme": "Consignes de sécurité",
+      "audio": [{ "v": "M-AU", "t": "Good morning, and welcome to your first day at Coastal Logistics. Before you start working in the warehouse, I need to go over a few safety rules. First, safety shoes and high-visibility vests must be worn at all times on the warehouse floor. You'll find them in the lockers by the entrance. Second, only staff with a valid license may operate the forklifts. If you haven't received your license yet, please don't touch them. Finally, if you hear the alarm, leave the building immediately by the nearest exit and gather in the parking lot. Now, let's start the tour." }],
+      "questions": [
+        { "id": "p4-09-q1", "prompt": "Who most likely are the listeners?", "options": ["New employees", "Forklift instructors", "Customers", "Delivery drivers"], "answer": 0, "explanation": "« welcome to your first day at Coastal Logistics ».", "focus": "inférence" },
+        { "id": "p4-09-q2", "prompt": "Where can listeners find safety equipment?", "options": ["In the parking lot", "At the reception desk", "In some lockers", "In the manager's office"], "answer": 2, "explanation": "« You'll find them in the lockers by the entrance ».", "focus": "détail" },
+        { "id": "p4-09-q3", "prompt": "What will the listeners do next?", "options": ["Take a written test", "Tour the facility", "Watch a video", "Get their licenses"], "answer": 1, "explanation": "« Now, let's start the tour ».", "focus": "action suivante" }
+      ],
+      "vocab": [{ "en": "high-visibility vest", "fr": "gilet haute visibilité" }, { "en": "locker", "fr": "casier" }] },
+
+    { "id": "p4-10", "part": 4, "difficulty": 3, "theme": "Message téléphonique",
+      "graphic": { "title": "Grand Rivière Hotel — Room rates (per night)", "rows": [["Room type", "Price"], ["Standard", "€95"], ["Superior", "€120"], ["Deluxe", "€150"], ["Suite", "€220"]] },
+      "audio": [{ "v": "W-US", "t": "Hello, this is Melissa from the Grand Rivière Hotel, returning your call about your stay from March third to March sixth. Unfortunately, the superior room you requested is no longer available for those dates because of a large conference in the city. However, we can offer you a deluxe room at the superior room price, since you're a member of our loyalty program. Breakfast is also included. Please call me back to confirm, as we can only hold the room until tomorrow at noon. My direct number is five five five, oh one nine eight." }],
+      "questions": [
+        { "id": "p4-10-q1", "prompt": "Why is the speaker calling?", "options": ["To offer a different room", "To confirm a cancellation", "To advertise a conference", "To request a payment"], "answer": 0, "explanation": "La chambre supérieure n'est plus disponible ; elle propose une chambre deluxe à la place.", "focus": "sujet" },
+        { "id": "p4-10-q2", "prompt": "Look at the graphic. How much will the listener pay per night if the offer is accepted?", "options": ["€95", "€120", "€150", "€220"], "answer": 1, "explanation": "Une chambre deluxe « at the superior room price » : 120 € selon le tableau, et non 150 €.", "focus": "graphique" },
+        { "id": "p4-10-q3", "prompt": "What is the deadline to respond?", "options": ["March 3", "Today at 5 p.m.", "Tomorrow at noon", "March 6"], "answer": 2, "explanation": "« we can only hold the room until tomorrow at noon ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "loyalty program", "fr": "programme de fidélité" }, { "en": "to hold a room", "fr": "garder une chambre en option" }] },
+
+    { "id": "p4-11", "part": 4, "difficulty": 3, "theme": "Podcast",
+      "audio": [{ "v": "M-US", "t": "Welcome back to Work Smarter, the podcast about productivity. Today's topic is a common problem: e-mail overload. According to a recent survey, office workers spend on average two and a half hours a day reading and answering messages. My guest today, consultant Amira Haddad, recommends a simple strategy: check your inbox only three times a day, at fixed times, and turn off notifications the rest of the time. She claims her clients have gained up to an hour of focused work daily. Of course, this doesn't suit every job. If you work in customer support, you may need to respond faster. After the break, Amira will share her tips on running shorter meetings." }],
+      "questions": [
+        { "id": "p4-11-q1", "prompt": "What is the main topic of the podcast episode?", "options": ["Customer service", "Managing e-mail", "Hiring consultants", "Working from home"], "answer": 1, "explanation": "« Today's topic is … e-mail overload ».", "focus": "sujet" },
+        { "id": "p4-11-q2", "prompt": "What does Ms. Haddad recommend?", "options": ["Using new software", "Delegating tasks", "Checking messages at scheduled times", "Answering e-mails immediately"], "answer": 2, "explanation": "« check your inbox only three times a day, at fixed times ».", "focus": "reformulation" },
+        { "id": "p4-11-q3", "prompt": "What will Ms. Haddad discuss after the break?", "options": ["Shorter meetings", "Customer complaints", "Survey results", "Notification settings"], "answer": 0, "explanation": "« After the break, Amira will share her tips on running shorter meetings ».", "focus": "action suivante" }
+      ],
+      "vocab": [{ "en": "overload", "fr": "surcharge" }, { "en": "inbox", "fr": "boîte de réception" }] },
+
+    { "id": "p4-12", "part": 4, "difficulty": 3, "theme": "Présentation d'un intervenant",
+      "audio": [{ "v": "W-GB", "t": "Good afternoon, and welcome to the second day of the Sustainable Aviation Forum. Our next speaker hardly needs an introduction. Doctor Kwame Mensah has spent fifteen years developing alternative fuels for commercial aircraft, and his laboratory recently completed the first transatlantic test flight powered entirely by fuel made from used cooking oil. Today he'll explain why, in his view, these fuels can cut aviation emissions by up to eighty percent, and what still stands in the way. Doctor Mensah will take questions at the end, so please write yours on the cards provided on your seats and hand them to our staff." }],
+      "questions": [
+        { "id": "p4-12-q1", "prompt": "What is Dr. Mensah's area of expertise?", "options": ["Air traffic management", "Alternative aviation fuels", "Aircraft design", "Airport construction"], "answer": 1, "explanation": "« developing alternative fuels for commercial aircraft ».", "focus": "détail" },
+        { "id": "p4-12-q2", "prompt": "What did Dr. Mensah's laboratory recently achieve?", "options": ["It won an international award.", "It opened a research center.", "It completed a long-distance test flight.", "It reduced airline ticket prices."], "answer": 2, "explanation": "« the first transatlantic test flight » : un vol d'essai long-courrier.", "focus": "reformulation" },
+        { "id": "p4-12-q3", "prompt": "How should listeners ask questions?", "options": ["By writing them on cards", "By raising their hands", "By sending e-mails", "By using a microphone"], "answer": 0, "explanation": "« please write yours on the cards provided on your seats ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "fuel", "fr": "carburant" }, { "en": "emissions", "fr": "émissions (de CO2)" }, { "en": "what stands in the way", "fr": "ce qui fait obstacle" }] }
+  ]
+}

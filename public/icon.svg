@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1b64be"/>
+  <g transform="translate(256 236) rotate(-35)" fill="#fff">
+    <path d="M-14 -150 C-14 -168 14 -168 14 -150 L14 -40 L150 30 L150 62 L14 22 L14 92 L52 120 L52 144 L0 130 L-52 144 L-52 120 L-14 92 L-14 22 L-150 62 L-150 30 L-14 -40 Z"/>
+  </g>
+  <text x="256" y="452" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="76" fill="#fff" letter-spacing="6">ENAC</text>
+</svg>

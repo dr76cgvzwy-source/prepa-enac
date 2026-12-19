@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+*.zip
+profil-*.json
+*.ics
+prepa-enac-sauvegarde-*.json

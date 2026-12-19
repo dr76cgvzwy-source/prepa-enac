@@ -1,0 +1,257 @@
+{
+  "items": [
+    { "id": "p3-01", "part": 3, "difficulty": 1, "theme": "Bureau",
+      "audio": [
+        { "v": "W-US", "t": "Hi Martin, I'm trying to book the large conference room for Friday afternoon, but the online system says it's unavailable. Do you know who reserved it?" },
+        { "v": "M-GB", "t": "I think the sales team has it for their quarterly review. They usually take the whole afternoon." },
+        { "v": "W-US", "t": "That's a problem. I've got twelve clients coming in from Toronto for a product demonstration." },
+        { "v": "M-GB", "t": "Why don't you use the training room on the fifth floor? It holds fifteen people, and it has a brand-new projector." },
+        { "v": "W-US", "t": "That could work. I'll go up and take a look at it right now." }
+      ],
+      "questions": [
+        { "id": "p3-01-q1", "prompt": "What is the woman trying to do?", "options": ["Reserve a meeting room", "Repair a projector", "Contact a sales team", "Schedule a training session"], "answer": 0, "explanation": "Elle dit « I'm trying to book the large conference room » : book = réserver.", "focus": "sujet" },
+        { "id": "p3-01-q2", "prompt": "Who is the woman expecting on Friday?", "options": ["New employees", "Sales representatives", "Clients from another city", "Technicians"], "answer": 2, "explanation": "« twelve clients coming in from Toronto » : des clients venus d'une autre ville.", "focus": "détail" },
+        { "id": "p3-01-q3", "prompt": "What will the woman most likely do next?", "options": ["Call the sales team", "Visit another room", "Cancel a demonstration", "Order new equipment"], "answer": 1, "explanation": "« I'll go up and take a look at it right now » : elle va voir la salle de formation.", "focus": "action suivante" }
+      ],
+      "vocab": [{ "en": "to book", "fr": "réserver" }, { "en": "quarterly review", "fr": "bilan trimestriel" }, { "en": "to hold (people)", "fr": "pouvoir accueillir" }] },
+
+    { "id": "p3-02", "part": 3, "difficulty": 1, "theme": "Commerce / service client",
+      "audio": [
+        { "v": "M-AU", "t": "Good morning, Greenleaf Office Furniture. How can I help you?" },
+        { "v": "W-US", "t": "Hello. I ordered six desk chairs from your website last week, and they were delivered yesterday. Unfortunately, two of them are the wrong color. I ordered black and received gray." },
+        { "v": "M-AU", "t": "I'm very sorry about that. Could you give me your order number?" },
+        { "v": "W-US", "t": "Sure, it's four, eight, two, seven, one." },
+        { "v": "M-AU", "t": "Thank you. I see the mistake. We'll send two black chairs today by express delivery, and our driver will pick up the gray ones at the same time. There's no charge, of course." }
+      ],
+      "questions": [
+        { "id": "p3-02-q1", "prompt": "Why is the woman calling?", "options": ["To place a new order", "To report an incorrect delivery", "To ask about a delivery date", "To request a refund"], "answer": 1, "explanation": "Deux chaises sont de la mauvaise couleur : elle signale une erreur de livraison.", "focus": "sujet" },
+        { "id": "p3-02-q2", "prompt": "What does the man ask for?", "options": ["An order number", "A delivery address", "A credit card number", "A photograph of the items"], "answer": 0, "explanation": "« Could you give me your order number? »", "focus": "détail" },
+        { "id": "p3-02-q3", "prompt": "What does the man say the company will do?", "options": ["Offer a discount on a future order", "Repaint the chairs", "Replace some items free of charge", "Send a technician"], "answer": 2, "explanation": "Il envoie deux chaises noires et précise « There's no charge » : remplacement gratuit.", "focus": "reformulation" }
+      ],
+      "vocab": [{ "en": "free of charge", "fr": "gratuitement" }, { "en": "to pick up", "fr": "venir chercher, récupérer" }] },
+
+    { "id": "p3-03", "part": 3, "difficulty": 2, "theme": "Voyage / aéroport",
+      "graphic": { "title": "Departures", "rows": [["Flight", "Destination", "Time", "Status"], ["AF 1234", "Lyon", "10:15", "On time"], ["LH 482", "Munich", "10:40", "Delayed"], ["BA 339", "London", "11:05", "On time"], ["KL 1270", "Amsterdam", "11:30", "Cancelled"]] },
+      "audio": [
+        { "v": "W-GB", "t": "Excuse me, I'm booked on the flight to Munich, but the screen says it's delayed. Do you know how long the delay will be?" },
+        { "v": "M-US", "t": "Yes, ma'am. The aircraft is coming from Frankfurt, and it left late because of fog. We're expecting about a ninety-minute delay." },
+        { "v": "W-GB", "t": "Ninety minutes? I have a connecting flight in Munich to Vienna. I'll never make it." },
+        { "v": "M-US", "t": "Let me check. I can rebook you on a direct flight to Vienna that leaves at twelve fifteen. You'd actually arrive earlier than planned." },
+        { "v": "W-GB", "t": "Perfect, let's do that." }
+      ],
+      "questions": [
+        { "id": "p3-03-q1", "prompt": "Look at the graphic. Which flight was the woman originally booked on?", "options": ["AF 1234", "LH 482", "BA 339", "KL 1270"], "answer": 1, "explanation": "Elle est réservée sur le vol pour Munich : LH 482 dans le tableau.", "focus": "graphique" },
+        { "id": "p3-03-q2", "prompt": "What caused the delay?", "options": ["A mechanical problem", "A crew shortage", "Bad weather", "A security check"], "answer": 2, "explanation": "« it left late because of fog » : le brouillard = mauvais temps.", "focus": "reformulation" },
+        { "id": "p3-03-q3", "prompt": "What does the man offer to do?", "options": ["Book her on a direct flight", "Upgrade her seat", "Provide a meal voucher", "Call a hotel"], "answer": 0, "explanation": "« I can rebook you on a direct flight to Vienna ».", "focus": "proposition" }
+      ],
+      "vocab": [{ "en": "connecting flight", "fr": "correspondance" }, { "en": "to rebook", "fr": "changer la réservation" }, { "en": "fog", "fr": "brouillard" }] },
+
+    { "id": "p3-04", "part": 3, "difficulty": 2, "theme": "Ressources humaines",
+      "audio": [
+        { "v": "M-US", "t": "Hi Sandra, it's Tom from human resources. I'm calling about the interviews for the accountant position. We have four candidates, and I'd like to schedule them all on Wednesday." },
+        { "v": "W-AU", "t": "Wednesday? I'm presenting the annual budget to the board that morning." },
+        { "v": "M-US", "t": "Oh, I didn't realize. How about Thursday, then?" },
+        { "v": "W-AU", "t": "Thursday works. But could you send me the candidates' résumés beforehand? I'd like to prepare some questions." },
+        { "v": "M-US", "t": "Of course. I'll e-mail them to you by the end of today." }
+      ],
+      "questions": [
+        { "id": "p3-04-q1", "prompt": "What is the conversation mainly about?", "options": ["Preparing a budget", "Scheduling job interviews", "Hiring an accounting firm", "Planning a board meeting"], "answer": 1, "explanation": "Il appelle pour organiser les entretiens d'embauche du poste de comptable.", "focus": "sujet" },
+        { "id": "p3-04-q2", "prompt": "What does the woman imply when she says, \"I'm presenting the annual budget to the board that morning\"?", "options": ["She needs help preparing a presentation.", "She is unavailable on Wednesday.", "The board meeting has been canceled.", "She would like to invite the candidates."], "answer": 1, "explanation": "Elle répond à la proposition du mercredi : elle sous-entend qu'elle n'est pas disponible ce jour-là. L'homme propose d'ailleurs jeudi.", "focus": "intention" },
+        { "id": "p3-04-q3", "prompt": "What does the woman ask the man to send?", "options": ["A list of interview questions", "A budget report", "A meeting agenda", "Some application documents"], "answer": 3, "explanation": "« send me the candidates' résumés » : les CV sont des documents de candidature.", "focus": "reformulation" }
+      ],
+      "vocab": [{ "en": "résumé (US) / CV (GB)", "fr": "CV" }, { "en": "beforehand", "fr": "à l'avance" }, { "en": "the board", "fr": "le conseil d'administration" }] },
+
+    { "id": "p3-05", "part": 3, "difficulty": 2, "theme": "Maintenance technique",
+      "audio": [
+        { "v": "W-US", "t": "Raj, Kenji, thanks for coming. The air conditioning on the third floor stopped working this morning, and it's getting really hot in the offices." },
+        { "v": "M-GB", "t": "We had a look at the main unit an hour ago. The problem is a broken fan motor." },
+        { "v": "M2-AU", "t": "Unfortunately, we don't have that part in stock. The supplier says they can deliver it on Monday." },
+        { "v": "W-US", "t": "Monday? That's four days away. Is there anything we can do in the meantime?" },
+        { "v": "M-GB", "t": "We can bring some portable fans from the warehouse. That should help a little." },
+        { "v": "W-US", "t": "OK, please do that. And I'll tell the staff they can work from home tomorrow if they prefer." }
+      ],
+      "questions": [
+        { "id": "p3-05-q1", "prompt": "What problem are the speakers discussing?", "options": ["A power outage", "A broken air-conditioning system", "A delayed shipment of fans", "A leak in the ceiling"], "answer": 1, "explanation": "« The air conditioning on the third floor stopped working ».", "focus": "sujet" },
+        { "id": "p3-05-q2", "prompt": "Why can't the problem be fixed right away?", "options": ["A replacement part is not available.", "The technicians are busy.", "The building is closed.", "The repair is too expensive."], "answer": 0, "explanation": "« we don't have that part in stock » : la pièce n'arrivera que lundi.", "focus": "cause" },
+        { "id": "p3-05-q3", "prompt": "What will the woman tell the staff?", "options": ["They should move to another floor.", "They may work from home.", "The office will close early.", "They should bring their own fans."], "answer": 1, "explanation": "« they can work from home tomorrow if they prefer ».", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "in stock", "fr": "en stock" }, { "en": "in the meantime", "fr": "en attendant" }, { "en": "fan", "fr": "ventilateur" }] },
+
+    { "id": "p3-06", "part": 3, "difficulty": 2, "theme": "Finance / facturation",
+      "audio": [
+        { "v": "W-GB", "t": "Hi Alex, do you have a moment? I've been going through the invoice from Barton Printing, and I think they've overcharged us." },
+        { "v": "M-US", "t": "Really? What's the problem?" },
+        { "v": "W-GB", "t": "We ordered five hundred brochures, but they've billed us for a thousand." },
+        { "v": "M-US", "t": "Hmm, that's odd. Actually, wait. We did change the order. Marketing called them last week and doubled the quantity for the trade fair." },
+        { "v": "W-GB", "t": "Oh, I wasn't told about that. In that case, I'll need a copy of the revised order for our records." },
+        { "v": "M-US", "t": "I'll ask Marketing to forward it to you." }
+      ],
+      "questions": [
+        { "id": "p3-06-q1", "prompt": "What does the woman think is wrong with the invoice?", "options": ["The price per unit is too high.", "It was sent to the wrong department.", "The quantity is incorrect.", "It has not been paid."], "answer": 2, "explanation": "500 brochures commandées, 1 000 facturées : elle pense que la quantité est fausse.", "focus": "détail" },
+        { "id": "p3-06-q2", "prompt": "Why did the order change?", "options": ["The printer made an error.", "More brochures were needed for an event.", "The design was updated.", "The budget was reduced."], "answer": 1, "explanation": "Le marketing a doublé la quantité « for the trade fair » (un salon = un événement).", "focus": "cause" },
+        { "id": "p3-06-q3", "prompt": "What does the woman request?", "options": ["A meeting with the printer", "A discount", "A copy of an updated order", "A new invoice"], "answer": 2, "explanation": "« I'll need a copy of the revised order » : revised = updated.", "focus": "reformulation" }
+      ],
+      "vocab": [{ "en": "to overcharge", "fr": "facturer trop cher" }, { "en": "trade fair", "fr": "salon professionnel" }, { "en": "for our records", "fr": "pour nos archives" }] },
+
+    { "id": "p3-07", "part": 3, "difficulty": 2, "theme": "Événementiel / traiteur",
+      "graphic": { "title": "Catering packages", "rows": [["Package", "Price per person"], ["Basic Lunch", "$18"], ["Deluxe Lunch", "$26"], ["Breakfast Buffet", "$15"], ["Afternoon Tea", "$12"]] },
+      "audio": [
+        { "v": "M-CA", "t": "Hi, I'm organizing a workshop for forty people next month, and I'm interested in your catering services." },
+        { "v": "W-US", "t": "Great. We have several packages. Will you need breakfast, lunch, or both?" },
+        { "v": "M-CA", "t": "Just lunch. Our budget is around twenty dollars per person." },
+        { "v": "W-US", "t": "Then I'd recommend our basic lunch. It includes sandwiches, a salad, and drinks." },
+        { "v": "M-CA", "t": "That sounds fine. Can you also provide vegetarian options?" },
+        { "v": "W-US", "t": "Absolutely. Just tell us how many vegetarian meals you need at least a week in advance." }
+      ],
+      "questions": [
+        { "id": "p3-07-q1", "prompt": "Look at the graphic. How much will the man probably pay per person?", "options": ["$18", "$26", "$15", "$12"], "answer": 0, "explanation": "Elle recommande le « basic lunch » : 18 $ dans le tableau, sous son budget de 20 $.", "focus": "graphique" },
+        { "id": "p3-07-q2", "prompt": "What does the man ask about?", "options": ["Delivery times", "Vegetarian meals", "Room rental", "Payment methods"], "answer": 1, "explanation": "« Can you also provide vegetarian options? »", "focus": "détail" },
+        { "id": "p3-07-q3", "prompt": "What does the woman ask the man to do?", "options": ["Pay a deposit", "Choose a menu by tomorrow", "Provide information in advance", "Visit the restaurant"], "answer": 2, "explanation": "Il doit indiquer le nombre de repas végétariens « at least a week in advance ».", "focus": "demande" }
+      ],
+      "vocab": [{ "en": "catering", "fr": "service traiteur" }, { "en": "in advance", "fr": "à l'avance" }] },
+
+    { "id": "p3-08", "part": 3, "difficulty": 1, "theme": "Mobilité / carrière",
+      "audio": [
+        { "v": "W-AU", "t": "Congratulations on your promotion, Leo! I heard you'll be managing the new branch in Singapore." },
+        { "v": "M-GB", "t": "Thanks, Priya. It's exciting, but there's a lot to organize before I leave in March." },
+        { "v": "W-AU", "t": "Is the company helping with the move?" },
+        { "v": "M-GB", "t": "Yes, they're covering my moving costs and the first three months of rent. The hardest part is finding a school for my daughter." },
+        { "v": "W-AU", "t": "My cousin lives in Singapore, and her kids go to an international school there. I can put you in touch with her if you like." },
+        { "v": "M-GB", "t": "That would be really helpful." }
+      ],
+      "questions": [
+        { "id": "p3-08-q1", "prompt": "Why is the man moving?", "options": ["He has a new position.", "His family wants to live abroad.", "He is retiring.", "He is studying overseas."], "answer": 0, "explanation": "Il a eu une promotion : il va diriger l'agence de Singapour.", "focus": "cause" },
+        { "id": "p3-08-q2", "prompt": "What does the man say is difficult?", "options": ["Learning a new language", "Finding a school", "Selling his house", "Paying the rent"], "answer": 1, "explanation": "« The hardest part is finding a school for my daughter ».", "focus": "détail" },
+        { "id": "p3-08-q3", "prompt": "What does the woman offer to do?", "options": ["Recommend a moving company", "Lend him money", "Help him pack", "Introduce him to a family member"], "answer": 3, "explanation": "« I can put you in touch with her » : elle propose de le mettre en contact avec sa cousine.", "focus": "proposition" }
+      ],
+      "vocab": [{ "en": "branch", "fr": "succursale, agence" }, { "en": "to put someone in touch with", "fr": "mettre quelqu'un en contact avec" }] },
+
+    { "id": "p3-09", "part": 3, "difficulty": 3, "theme": "Marketing / production",
+      "audio": [
+        { "v": "M-US", "t": "Jenna, the packaging samples for our new energy drink just arrived from the factory." },
+        { "v": "W-GB", "t": "Finally! How do they look?" },
+        { "v": "M-US", "t": "The design is great, but the logo is printed in the wrong shade of green. It doesn't match our brand colors." },
+        { "v": "W-GB", "t": "The launch is in ten days. That's cutting it close." },
+        { "v": "M-US", "t": "I know. I've already called the factory, and they said they can reprint everything by next Tuesday." },
+        { "v": "W-GB", "t": "Good. Ask them to send us a photo of the first corrected box before they print the rest." }
+      ],
+      "questions": [
+        { "id": "p3-09-q1", "prompt": "What product are the speakers discussing?", "options": ["A beverage", "A cosmetic product", "A sports shoe", "A snack bar"], "answer": 0, "explanation": "« our new energy drink » : une boisson (beverage).", "focus": "reformulation" },
+        { "id": "p3-09-q2", "prompt": "What does the woman mean when she says, \"That's cutting it close\"?", "options": ["The packaging is too small.", "There is very little time left.", "The price should be reduced.", "The design needs to be cut."], "answer": 1, "explanation": "« cutting it close » = c'est juste niveau délai. Le lancement est dans dix jours.", "focus": "intention" },
+        { "id": "p3-09-q3", "prompt": "What does the woman ask the man to do?", "options": ["Cancel the order", "Find a new factory", "Request a picture", "Change the logo design"], "answer": 2, "explanation": "« Ask them to send us a photo of the first corrected box ».", "focus": "demande" }
+      ],
+      "vocab": [{ "en": "shade", "fr": "nuance, teinte" }, { "en": "launch", "fr": "lancement" }, { "en": "to cut it close", "fr": "avoir peu de marge" }] },
+
+    { "id": "p3-10", "part": 3, "difficulty": 1, "theme": "Santé / rendez-vous",
+      "audio": [
+        { "v": "W-US", "t": "Good afternoon, Riverside Dental Clinic." },
+        { "v": "M-AU", "t": "Hi, this is Paul Bennett. I have an appointment with Doctor Hughes tomorrow at ten, but I need to change it. Something's come up at work." },
+        { "v": "W-US", "t": "No problem, Mr. Bennett. Doctor Hughes is fully booked this week, but Doctor Morales has an opening on Thursday at four." },
+        { "v": "M-AU", "t": "Four o'clock is fine, but I'd rather see Doctor Hughes, since she knows my history." },
+        { "v": "W-US", "t": "I understand. Her next available slot is Monday at eight thirty." },
+        { "v": "M-AU", "t": "I'll take that one, then." }
+      ],
+      "questions": [
+        { "id": "p3-10-q1", "prompt": "Why is the man calling?", "options": ["To reschedule an appointment", "To ask about a bill", "To find a new dentist", "To cancel his insurance"], "answer": 0, "explanation": "« I need to change it » : il veut déplacer son rendez-vous.", "focus": "sujet" },
+        { "id": "p3-10-q2", "prompt": "Why does the man prefer Doctor Hughes?", "options": ["She is less expensive.", "She is familiar with his case.", "Her office is closer.", "She works on weekends."], "answer": 1, "explanation": "« she knows my history » : elle connaît son dossier.", "focus": "cause" },
+        { "id": "p3-10-q3", "prompt": "When will the man most likely see the dentist?", "options": ["Tomorrow at ten", "Thursday at four", "Monday at eight thirty", "Friday afternoon"], "answer": 2, "explanation": "Il accepte le créneau de lundi 8 h 30 avec le Dr Hughes.", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "something's come up", "fr": "j'ai un empêchement" }, { "en": "slot / opening", "fr": "créneau disponible" }] },
+
+    { "id": "p3-11", "part": 3, "difficulty": 2, "theme": "Informatique",
+      "audio": [
+        { "v": "M-GB", "t": "Hi Grace, I can't log in to the customer database. It keeps saying my password has expired." },
+        { "v": "W-CA", "t": "That's because we moved to the new system over the weekend. Everyone has to create a new password." },
+        { "v": "M-GB", "t": "Nobody told me about that." },
+        { "v": "W-CA", "t": "An e-mail went out on Friday, but a lot of people missed it. Here, I'll send you the link to reset it. Just make sure your new password has at least twelve characters." },
+        { "v": "M-GB", "t": "Twelve? That's a lot to remember." },
+        { "v": "W-CA", "t": "You can use a password manager. The IT department installed one on all laptops last month." }
+      ],
+      "questions": [
+        { "id": "p3-11-q1", "prompt": "What problem does the man have?", "options": ["His laptop is broken.", "He cannot access a system.", "He lost a customer file.", "He forgot a meeting."], "answer": 1, "explanation": "« I can't log in to the customer database ».", "focus": "sujet" },
+        { "id": "p3-11-q2", "prompt": "According to the woman, what happened over the weekend?", "options": ["The office was renovated.", "Some laptops were replaced.", "A new system was introduced.", "An e-mail server stopped working."], "answer": 2, "explanation": "« we moved to the new system over the weekend ».", "focus": "détail" },
+        { "id": "p3-11-q3", "prompt": "What does the woman suggest?", "options": ["Writing down the password", "Calling a colleague", "Waiting until Monday", "Using a password manager"], "answer": 3, "explanation": "« You can use a password manager » (gestionnaire de mots de passe).", "focus": "suggestion" }
+      ],
+      "vocab": [{ "en": "to log in", "fr": "se connecter" }, { "en": "to reset", "fr": "réinitialiser" }] },
+
+    { "id": "p3-12", "part": 3, "difficulty": 3, "theme": "Aviation / opérations",
+      "audio": [
+        { "v": "W-GB", "t": "Captain Moreau, operations here. The weather in Dublin is getting worse. The wind is expected to exceed limits by the time you'd arrive." },
+        { "v": "M-US", "t": "I saw the latest forecast. What's the plan for my passengers?" },
+        { "v": "W-GB", "t": "We're proposing a delay of two hours. The storm should have passed by then." },
+        { "v": "M-US", "t": "That's fine with me, but my crew will run out of duty time if we wait any longer than that." },
+        { "v": "W-GB", "t": "Understood. If the forecast doesn't improve by noon, we'll bring in a replacement crew from Paris." }
+      ],
+      "questions": [
+        { "id": "p3-12-q1", "prompt": "Who most likely is the man?", "options": ["A weather forecaster", "An airline pilot", "A passenger", "A hotel manager"], "answer": 1, "explanation": "On l'appelle « Captain », il parle de « my passengers » et « my crew » : c'est un commandant de bord.", "focus": "inférence" },
+        { "id": "p3-12-q2", "prompt": "What is the reason for the delay?", "options": ["Strong winds at the destination", "A technical issue", "A crew shortage", "Heavy air traffic"], "answer": 0, "explanation": "« The wind is expected to exceed limits » à Dublin, la destination.", "focus": "cause" },
+        { "id": "p3-12-q3", "prompt": "What will happen if conditions do not improve by noon?", "options": ["The flight will be canceled.", "The passengers will receive a refund.", "Another crew will be called in.", "The flight will go to Paris."], "answer": 2, "explanation": "« we'll bring in a replacement crew from Paris ». Le piège : Paris est cité, mais l'avion n'y va pas.", "focus": "détail" }
+      ],
+      "vocab": [{ "en": "duty time", "fr": "temps de service" }, { "en": "to exceed limits", "fr": "dépasser les limites" }, { "en": "replacement crew", "fr": "équipage de relève" }] },
+
+    { "id": "p3-13", "part": 3, "difficulty": 3, "theme": "Immobilier",
+      "graphic": { "title": "Available office suites", "rows": [["Suite", "Size", "Monthly rent"], ["Suite 101", "80 m²", "€1,600"], ["Suite 204", "120 m²", "€2,300"], ["Suite 310", "150 m²", "€2,700"], ["Suite 402", "200 m²", "€3,500"]] },
+      "audio": [
+        { "v": "M-US", "t": "So, Ms. Dubois, how many employees will be using the office?" },
+        { "v": "W-GB", "t": "Right now we're eight, but we're hiring four more people this year, so we need room for about twelve." },
+        { "v": "M-US", "t": "Then I'd suggest at least a hundred and twenty square meters." },
+        { "v": "W-GB", "t": "Our budget is two thousand five hundred euros a month, maximum." },
+        { "v": "M-US", "t": "In that case, this suite is the best match. And the rent includes parking for three cars." },
+        { "v": "W-GB", "t": "Could I see it this afternoon?" }
+      ],
+      "questions": [
+        { "id": "p3-13-q1", "prompt": "What is the woman looking for?", "options": ["A parking space", "A new employee", "An apartment", "Office space for her company"], "answer": 3, "explanation": "Elle cherche un bureau pour une équipe de douze personnes.", "focus": "sujet" },
+        { "id": "p3-13-q2", "prompt": "Look at the graphic. Which suite does the man recommend?", "options": ["Suite 101", "Suite 204", "Suite 310", "Suite 402"], "answer": 1, "explanation": "Il faut au moins 120 m² et au plus 2 500 € par mois : seule la suite 204 (120 m², 2 300 €) convient.", "focus": "graphique" },
+        { "id": "p3-13-q3", "prompt": "What does the woman ask to do?", "options": ["Visit the property", "Sign a contract", "Lower the rent", "Meet the owner"], "answer": 0, "explanation": "« Could I see it this afternoon? » : elle veut visiter.", "focus": "demande" }
+      ],
+      "vocab": [{ "en": "rent", "fr": "loyer" }, { "en": "the best match", "fr": "ce qui correspond le mieux" }] },
+
+    { "id": "p3-14", "part": 3, "difficulty": 2, "theme": "Événementiel / conférence",
+      "audio": [
+        { "v": "W-US", "t": "Mark, bad news. Doctor Feldman just called. She has the flu and can't give the keynote speech at Saturday's conference." },
+        { "v": "M-CA", "t": "Oh no. Her talk was the main reason a lot of people registered." },
+        { "v": "W-US", "t": "I know. She offered to give her presentation by video link instead, from home." },
+        { "v": "M-CA", "t": "Well, that's better than nothing. Can our audiovisual team handle that?" },
+        { "v": "W-US", "t": "I'll check with them, but I think we'll need to rent a larger screen." },
+        { "v": "M-CA", "t": "OK. And let's e-mail the participants today so they're not surprised." }
+      ],
+      "questions": [
+        { "id": "p3-14-q1", "prompt": "What problem does the woman mention?", "options": ["A venue is unavailable.", "A speaker is ill.", "Registration numbers are low.", "A flight was canceled."], "answer": 1, "explanation": "« She has the flu » : l'intervenante est malade.", "focus": "sujet" },
+        { "id": "p3-14-q2", "prompt": "What has Doctor Feldman offered to do?", "options": ["Postpone her talk", "Send a colleague", "Speak remotely", "Refund participants"], "answer": 2, "explanation": "« give her presentation by video link » = intervenir à distance.", "focus": "reformulation" },
+        { "id": "p3-14-q3", "prompt": "What does the man suggest doing?", "options": ["Contacting attendees", "Canceling the conference", "Finding a new speaker", "Renting a bigger room"], "answer": 0, "explanation": "« let's e-mail the participants today ». Attention : c'est un écran plus grand, pas une salle, qu'il faudra louer.", "focus": "suggestion" }
+      ],
+      "vocab": [{ "en": "keynote speech", "fr": "discours d'ouverture" }, { "en": "remotely", "fr": "à distance" }] },
+
+    { "id": "p3-15", "part": 3, "difficulty": 2, "theme": "Voyage / location",
+      "audio": [
+        { "v": "M-AU", "t": "Hi, I reserved a compact car for three days. The name is Harris." },
+        { "v": "W-US", "t": "Welcome, Mr. Harris. I have your reservation here. Would you like to add insurance for twenty dollars a day?" },
+        { "v": "M-AU", "t": "My credit card already covers rental cars, I think." },
+        { "v": "W-US", "t": "Some cards only cover damage, not theft. You might want to call your bank to check." },
+        { "v": "M-AU", "t": "I'd rather not risk it. I'll take your insurance." },
+        { "v": "W-US", "t": "All right. Your car is in space twelve, just outside the door." }
+      ],
+      "questions": [
+        { "id": "p3-15-q1", "prompt": "Where most likely are the speakers?", "options": ["At a bank", "At a travel agency", "In a parking garage", "At a car rental counter"], "answer": 3, "explanation": "Réservation d'une voiture, assurance par jour : comptoir de location de voitures.", "focus": "lieu" },
+        { "id": "p3-15-q2", "prompt": "What does the woman say about some credit cards?", "options": ["They are not accepted.", "They charge extra fees.", "They offer limited coverage.", "They cannot be used abroad."], "answer": 2, "explanation": "« Some cards only cover damage, not theft » : couverture limitée.", "focus": "reformulation" },
+        { "id": "p3-15-q3", "prompt": "Why does the man say, \"I'd rather not risk it\"?", "options": ["To decline a larger car", "To explain why he will buy insurance", "To refuse to call his bank", "To complain about the price"], "answer": 1, "explanation": "Il ne veut pas prendre de risque et enchaîne : « I'll take your insurance ».", "focus": "intention" }
+      ],
+      "vocab": [{ "en": "theft", "fr": "vol (délit)" }, { "en": "coverage", "fr": "couverture (assurance)" }] },
+
+    { "id": "p3-16", "part": 3, "difficulty": 3, "theme": "Ventes / stratégie",
+      "graphic": { "title": "Third-quarter sales (units)", "rows": [["Region", "Sales"], ["North", "1,200"], ["South", "950"], ["East", "1,480"], ["West", "700"]] },
+      "audio": [
+        { "v": "W-GB", "t": "Have you seen the third-quarter sales figures?" },
+        { "v": "M-US", "t": "Yes, I was just looking at them. Sales in the east are excellent. The new advertising campaign really worked there." },
+        { "v": "W-GB", "t": "True, but I'm worried about the region with the lowest sales. They've dropped for two quarters in a row." },
+        { "v": "M-US", "t": "I spoke with the regional manager. She says a competitor opened three stores there in July." },
+        { "v": "W-GB", "t": "Then maybe we should run the same campaign in that region. Let's propose it at Monday's meeting." }
+      ],
+      "questions": [
+        { "id": "p3-16-q1", "prompt": "What does the man say about the eastern region?", "options": ["A campaign was successful.", "A store was closed.", "Prices were increased.", "A new manager was hired."], "answer": 0, "explanation": "« The new advertising campaign really worked there ».", "focus": "détail" },
+        { "id": "p3-16-q2", "prompt": "Look at the graphic. Which region is the woman worried about?", "options": ["North", "South", "East", "West"], "answer": 3, "explanation": "La région aux ventes les plus faibles (lowest sales) : l'Ouest, 700 unités.", "focus": "graphique" },
+        { "id": "p3-16-q3", "prompt": "What does the woman suggest?", "options": ["Opening new stores", "Hiring more staff", "Extending an advertising campaign", "Lowering prices"], "answer": 2, "explanation": "« run the same campaign in that region » = étendre la campagne à cette région.", "focus": "suggestion" }
+      ],
+      "vocab": [{ "en": "in a row", "fr": "d'affilée" }, { "en": "competitor", "fr": "concurrent" }] }
+  ]
+}

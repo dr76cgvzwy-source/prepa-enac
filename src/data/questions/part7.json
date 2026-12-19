@@ -1,0 +1,1229 @@
+{
+ "items": [
+  {
+   "id": "p7-01",
+   "part": 7,
+   "difficulty": 1,
+   "theme": "Avis / notice",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "avis",
+     "title": "ATTENTION TENANTS — Elevator Maintenance",
+     "text": "The elevators in Building A will be out of service on Saturday, April 5, from 8:00 a.m. to 2:00 p.m. for scheduled maintenance.\n\nDuring this time, please use the stairs or the elevators in Building B, which is connected to Building A on the ground floor. Residents who need assistance carrying heavy items may contact the front desk at least 24 hours in advance.\n\nWe apologize for any inconvenience.\n— Lakeview Residences Management"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-01-q1",
+     "prompt": "What is the purpose of the notice?",
+     "options": [
+      "To announce the installation of new elevators",
+      "To ask residents to move to Building B",
+      "To advertise apartments in Building B",
+      "To inform residents about a temporary elevator closure"
+     ],
+     "answer": 3,
+     "explanation": "Les ascenseurs seront hors service quelques heures pour maintenance : fermeture temporaire.",
+     "focus": "objectif du document"
+    },
+    {
+     "id": "p7-01-q2",
+     "prompt": "What are residents who need help with heavy items asked to do?",
+     "options": [
+      "Use the stairs on Sunday",
+      "Wait until 2:00 p.m.",
+      "Ask a neighbor for help",
+      "Contact the front desk a day ahead"
+     ],
+     "answer": 3,
+     "explanation": "« contact the front desk at least 24 hours in advance » = au moins un jour avant.",
+     "focus": "détail"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "out of service",
+     "fr": "hors service"
+    },
+    {
+     "en": "tenant",
+     "fr": "locataire"
+    }
+   ]
+  },
+  {
+   "id": "p7-02",
+   "part": 7,
+   "difficulty": 1,
+   "theme": "Échange de SMS",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "messages",
+     "title": "Text-message chain",
+     "text": "Kim Novak [9:12 A.M.]: Hi Sam, are you still at the office? I left my presentation notes on my desk.\nSam Ortiz [9:13 A.M.]: Yes, I’m here until noon. Do you need me to send them?\nKim Novak [9:14 A.M.]: That would be great. The client meeting starts at 10:30 and I’m already at their building.\nSam Ortiz [9:16 A.M.]: No problem. They’re in the blue folder, right?\nKim Novak [9:16 A.M.]: Exactly.\nSam Ortiz [9:20 A.M.]: I scanned them and e-mailed you the file. Let me know if you can’t open it.\nKim Novak [9:22 A.M.]: Got it. You’re a lifesaver!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-02-q1",
+     "prompt": "Why does Ms. Novak contact Mr. Ortiz?",
+     "options": [
+      "She needs a ride to a client’s office.",
+      "She wants to reschedule a client meeting.",
+      "She is late for a meeting with him.",
+      "She forgot some documents."
+     ],
+     "answer": 3,
+     "explanation": "Elle a laissé ses notes de présentation sur son bureau.",
+     "focus": "objectif"
+    },
+    {
+     "id": "p7-02-q2",
+     "prompt": "At 9:16 A.M., what does Ms. Novak mean when she writes, \"Exactly\"?",
+     "options": [
+      "The meeting time is correct.",
+      "Mr. Ortiz has correctly identified the folder.",
+      "She wants the notes printed.",
+      "She will arrive at noon."
+     ],
+     "answer": 1,
+     "explanation": "Elle confirme que les notes sont bien dans le dossier bleu.",
+     "focus": "intention"
+    },
+    {
+     "id": "p7-02-q3",
+     "prompt": "What does Mr. Ortiz do for Ms. Novak?",
+     "options": [
+      "He calls the client.",
+      "He prints extra copies.",
+      "He sends her an electronic copy.",
+      "He drives the notes to the client."
+     ],
+     "answer": 2,
+     "explanation": "« I scanned them and e-mailed you the file ».",
+     "focus": "reformulation"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "lifesaver",
+     "fr": "sauveur (« tu me sauves la vie »)"
+    },
+    {
+     "en": "to scan",
+     "fr": "numériser"
+    }
+   ]
+  },
+  {
+   "id": "p7-03",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "Offre d’emploi",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "offre d’emploi",
+     "title": "Bluewave Travel — Customer Service Representative (Full-time)",
+     "text": "Bluewave Travel, a leading online travel agency, is looking for a customer service representative to join our team in Lisbon.\n\nResponsibilities include answering customer inquiries by phone and e-mail, modifying bookings, and handling complaints.\n\nRequirements:\n• Fluency in English and Portuguese (knowledge of Spanish is a plus)\n• At least one year of experience in a customer-facing role\n• Ability to work weekend shifts twice a month\n\nWe offer a competitive salary, free language courses, and discounts on travel packages. To apply, send your CV and a cover letter to jobs@bluewave.com by July 15. Only shortlisted candidates will be contacted."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-03-q1",
+     "prompt": "What is NOT mentioned as a responsibility of the position?",
+     "options": [
+      "Training new employees",
+      "Dealing with complaints",
+      "Answering phone calls",
+      "Changing reservations"
+     ],
+     "answer": 0,
+     "explanation": "Le texte cite les appels, la modification des réservations et les réclamations, mais pas la formation des nouveaux.",
+     "focus": "question NOT"
+    },
+    {
+     "id": "p7-03-q2",
+     "prompt": "What is indicated about the position?",
+     "options": [
+      "It is located in Madrid.",
+      "It requires fluency in Spanish.",
+      "It is a part-time job.",
+      "It requires occasional weekend work."
+     ],
+     "answer": 3,
+     "explanation": "« weekend shifts twice a month ». L’espagnol est seulement un plus.",
+     "focus": "inférence"
+    },
+    {
+     "id": "p7-03-q3",
+     "prompt": "What benefit is offered to employees?",
+     "options": [
+      "Free housing",
+      "Reduced prices on trips",
+      "A company car",
+      "Flexible working hours"
+     ],
+     "answer": 1,
+     "explanation": "« discounts on travel packages » = réductions sur les voyages.",
+     "focus": "reformulation"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "inquiry",
+     "fr": "demande de renseignements"
+    },
+    {
+     "en": "shift",
+     "fr": "poste, service (horaires)"
+    },
+    {
+     "en": "shortlisted",
+     "fr": "présélectionné"
+    }
+   ]
+  },
+  {
+   "id": "p7-04",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "E-mail professionnel",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "title": "From: Helen Burke — To: Marcus Lindqvist — Subject: Your visit to our plant",
+     "text": "Dear Mr. Lindqvist,\n\nThank you for confirming your visit to our production plant in Graz on September 18. — [1] —\n\nOur driver will pick you up at your hotel at 8:30 a.m. and bring you directly to the plant. After a short welcome meeting with our production manager, Ms. Weber, you will tour the assembly lines. — [2] — Please note that, for safety reasons, closed-toe shoes are required in all production areas. — [3] —\n\nLunch will be served in our staff restaurant, after which we will discuss the terms of the supply agreement. — [4] —\n\nI look forward to meeting you.\n\nBest regards,\nHelen Burke, Sales Department"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-04-q1",
+     "prompt": "What is the purpose of the e-mail?",
+     "options": [
+      "To request a signed contract",
+      "To cancel a meeting",
+      "To provide details about a visit",
+      "To recommend a hotel"
+     ],
+     "answer": 2,
+     "explanation": "L’e-mail détaille le programme de la visite de l’usine.",
+     "focus": "objectif"
+    },
+    {
+     "id": "p7-04-q2",
+     "prompt": "What is Mr. Lindqvist asked to do?",
+     "options": [
+      "Arrive at the plant at 8:30 a.m.",
+      "Bring a copy of the contract",
+      "Wear appropriate footwear",
+      "Book a taxi"
+     ],
+     "answer": 2,
+     "explanation": "« closed-toe shoes are required ». À 8 h 30, c’est le chauffeur qui vient le chercher à l’hôtel.",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-04-q3",
+     "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Safety glasses and helmets will be provided at the entrance.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": 2,
+     "explanation": "La phrase complète la consigne de sécurité sur les chaussures : elle se place juste après, en [3].",
+     "focus": "insertion de phrase"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "assembly line",
+     "fr": "chaîne de montage"
+    },
+    {
+     "en": "closed-toe shoes",
+     "fr": "chaussures fermées"
+    },
+    {
+     "en": "supply agreement",
+     "fr": "contrat d’approvisionnement"
+    }
+   ]
+  },
+  {
+   "id": "p7-05",
+   "part": 7,
+   "difficulty": 1,
+   "theme": "Facture",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "facture",
+     "title": "GREENWAY OFFICE SUPPLIES — INVOICE No. 20931",
+     "text": "Customer: Hartley & Sons Accounting, 12 Mill Lane, Bristol\nDate: 4 November\n\nItem — Quantity — Unit price — Total\nA4 copy paper (box) — 10 — £22.00 — £220.00\nBlack toner cartridge — 4 — £65.00 — £260.00\nDesk organizer — 6 — £12.50 — £75.00\n\nSubtotal: £555.00\nDelivery: free (orders over £300)\nTotal due: £555.00\n\nPayment due within 30 days. A 2% discount applies if payment is received within 10 days."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-05-q1",
+     "prompt": "Why was there no delivery charge?",
+     "options": [
+      "The customer picked up the items.",
+      "It was the customer’s first order.",
+      "A coupon was used.",
+      "The order exceeded a certain amount."
+     ],
+     "answer": 3,
+     "explanation": "Livraison gratuite au-delà de 300 £ ; la commande fait 555 £.",
+     "focus": "inférence"
+    },
+    {
+     "id": "p7-05-q2",
+     "prompt": "How can Hartley & Sons reduce the amount they pay?",
+     "options": [
+      "By ordering more paper",
+      "By paying in cash",
+      "By returning the desk organizers",
+      "By paying within ten days"
+     ],
+     "answer": 3,
+     "explanation": "« A 2% discount applies if payment is received within 10 days ».",
+     "focus": "détail"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "invoice",
+     "fr": "facture"
+    },
+    {
+     "en": "total due",
+     "fr": "montant à payer"
+    }
+   ]
+  },
+  {
+   "id": "p7-06",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "Article de presse",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "article",
+     "title": "Riverside Café Wins Regional Award — by Tom Ellis",
+     "text": "The Riverside Café in Hollow Creek has been named “Best Small Business of the Year” by the Northern Valley Chamber of Commerce. Opened just three years ago by former engineer Nadia Petrov, the café has become a popular meeting spot for local residents and tourists alike.\n\nMs. Petrov credits her success to two decisions: buying all her produce from farms within 50 kilometers, and hiring young people from the area’s vocational school. “I wanted the café to belong to the community,” she said.\n\nThe award comes with a €5,000 prize, which Ms. Petrov plans to use to build an outdoor terrace by next summer. The café, located on Mill Street, is open every day except Monday."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-06-q1",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A change in a local law",
+      "The opening of a new café",
+      "A cooking competition",
+      "A business receiving recognition"
+     ],
+     "answer": 3,
+     "explanation": "Le café reçoit le prix de la meilleure petite entreprise de l’année.",
+     "focus": "sujet"
+    },
+    {
+     "id": "p7-06-q2",
+     "prompt": "What is indicated about Ms. Petrov?",
+     "options": [
+      "She is a member of the Chamber of Commerce.",
+      "She previously worked in a different field.",
+      "She studied at a vocational school.",
+      "She owns several cafés."
+     ],
+     "answer": 1,
+     "explanation": "« former engineer » : elle était ingénieure avant.",
+     "focus": "inférence"
+    },
+    {
+     "id": "p7-06-q3",
+     "prompt": "According to the article, what will the prize money be used for?",
+     "options": [
+      "Hiring more staff",
+      "Adding an outdoor seating area",
+      "Buying a farm",
+      "Opening a second café"
+     ],
+     "answer": 1,
+     "explanation": "« to build an outdoor terrace » = un espace extérieur pour s’asseoir.",
+     "focus": "reformulation"
+    },
+    {
+     "id": "p7-06-q4",
+     "prompt": "In paragraph 2, line 1, the word \"credits\" is closest in meaning to",
+     "options": [
+      "attributes",
+      "pays",
+      "believes",
+      "lends"
+     ],
+     "answer": 0,
+     "explanation": "« credit something to » = attribuer quelque chose à.",
+     "focus": "sens en contexte"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "former",
+     "fr": "ancien (ex-)"
+    },
+    {
+     "en": "produce",
+     "fr": "produits frais (fruits et légumes)"
+    },
+    {
+     "en": "vocational school",
+     "fr": "lycée professionnel"
+    }
+   ]
+  },
+  {
+   "id": "p7-07",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "Horaires",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "page web",
+     "title": "Coastline Ferries — Winter Timetable (November 1 – March 31)",
+     "text": "Portsmouth → Cherbourg\n• Departs 08:00, arrives 14:30 (daily)\n• Departs 22:45, arrives 07:00 (overnight, Monday–Friday only)\n\nCherbourg → Portsmouth\n• Departs 16:00, arrives 21:15 (daily)\n\nOvernight crossings include a private cabin. Passengers traveling with a vehicle must check in at least 60 minutes before departure; foot passengers, 30 minutes. Online bookings receive a 10% discount.\n\nNote: The 08:00 departure will not operate on December 25 and January 1."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-07-q1",
+     "prompt": "What is indicated about the overnight crossing?",
+     "options": [
+      "It is the cheapest option.",
+      "It departs from Cherbourg.",
+      "It does not run on weekends.",
+      "It runs every day."
+     ],
+     "answer": 2,
+     "explanation": "« Monday–Friday only » : pas le week-end.",
+     "focus": "inférence"
+    },
+    {
+     "id": "p7-07-q2",
+     "prompt": "How early must a passenger traveling with a car check in?",
+     "options": [
+      "15 minutes before departure",
+      "30 minutes before departure",
+      "Two hours before departure",
+      "One hour before departure"
+     ],
+     "answer": 3,
+     "explanation": "« with a vehicle … at least 60 minutes ». 30 minutes concerne les piétons.",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-07-q3",
+     "prompt": "What will happen on January 1?",
+     "options": [
+      "Online discounts will end.",
+      "A morning departure will be canceled.",
+      "The winter timetable will begin.",
+      "Overnight cabins will be free."
+     ],
+     "answer": 1,
+     "explanation": "« The 08:00 departure will not operate on … January 1 ».",
+     "focus": "détail"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "crossing",
+     "fr": "traversée"
+    },
+    {
+     "en": "foot passenger",
+     "fr": "passager piéton"
+    }
+   ]
+  },
+  {
+   "id": "p7-08",
+   "part": 7,
+   "difficulty": 3,
+   "theme": "Discussion en ligne",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "chat",
+     "title": "Online chat discussion",
+     "text": "Laura Chen [10:02]: Good morning, team. The client in Montreal wants the final version of the website by Thursday instead of next Monday.\nBen Adeyemi [10:04]: Thursday? We still haven’t finished testing the payment page.\nLaura Chen [10:05]: I know. Is there any way we can speed things up?\nSofia Rossi [10:07]: I can postpone my work on the mobile app and help Ben with testing.\nBen Adeyemi [10:08]: That would help a lot. With two of us, we could finish by Wednesday evening.\nDaniel Park [10:10]: And I’ll ask the client to send the remaining product photos today; otherwise we can’t complete the catalog pages.\nLaura Chen [10:11]: Great. Daniel, let me know as soon as you hear from them. I’ll update the project schedule."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-08-q1",
+     "prompt": "Why did Ms. Chen start the discussion?",
+     "options": [
+      "A new team member has joined.",
+      "A client has canceled a project.",
+      "A deadline has been moved forward.",
+      "A website has stopped working."
+     ],
+     "answer": 2,
+     "explanation": "Le client veut le site jeudi au lieu de lundi : l’échéance est avancée.",
+     "focus": "objectif"
+    },
+    {
+     "id": "p7-08-q2",
+     "prompt": "What does Ms. Rossi offer to do?",
+     "options": [
+      "Contact the client",
+      "Help a coworker with testing",
+      "Design the payment page",
+      "Update the project schedule"
+     ],
+     "answer": 1,
+     "explanation": "« help Ben with testing ».",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-08-q3",
+     "prompt": "At 10:08, what does Mr. Adeyemi mean when he writes, \"That would help a lot\"?",
+     "options": [
+      "He welcomes Ms. Rossi’s assistance.",
+      "He wants to postpone the mobile app.",
+      "He thinks the client is being helpful.",
+      "He needs more product photos."
+     ],
+     "answer": 0,
+     "explanation": "Il répond à la proposition d’aide de Sofia : il l’accepte avec plaisir.",
+     "focus": "intention"
+    },
+    {
+     "id": "p7-08-q4",
+     "prompt": "What will Mr. Park most likely do next?",
+     "options": [
+      "Contact the client",
+      "Take product photos",
+      "Update the project schedule",
+      "Test the payment page"
+     ],
+     "answer": 0,
+     "explanation": "« I’ll ask the client to send the remaining product photos today ». C’est Laura qui mettra le planning à jour.",
+     "focus": "action suivante"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "to speed up",
+     "fr": "accélérer"
+    },
+    {
+     "en": "to move forward (a deadline)",
+     "fr": "avancer (une échéance)"
+    }
+   ]
+  },
+  {
+   "id": "p7-09",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "Lettre commerciale",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "lettre",
+     "title": "Kingsley Fitness Club — Membership renewal",
+     "text": "Dear Ms. Alvarez,\n\nOur records show that your annual membership to the Kingsley Fitness Club will expire on February 28. We hope you have enjoyed using our facilities this past year.\n\nTo thank you for your loyalty, we are pleased to offer you a renewal rate of $420 for twelve months — a saving of $60 off our standard price. If you renew before February 15, you will also receive two free sessions with a personal trainer. You can renew online at kingsleyfitness.com, by phone, or at the reception desk of any of our four locations.\n\nPlease note that the swimming pool at our Elm Street location will be closed for repairs throughout March.\n\nSincerely,\nPaul Grant, Membership Services"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-09-q1",
+     "prompt": "What is the main purpose of the letter?",
+     "options": [
+      "To encourage a member to renew",
+      "To advertise a new location",
+      "To confirm a cancellation",
+      "To announce a price increase"
+     ],
+     "answer": 0,
+     "explanation": "La lettre propose un tarif préférentiel de renouvellement.",
+     "focus": "objectif"
+    },
+    {
+     "id": "p7-09-q2",
+     "prompt": "What is the standard price of an annual membership?",
+     "options": [
+      "$460",
+      "$360",
+      "$480",
+      "$420"
+     ],
+     "answer": 2,
+     "explanation": "420 $ = prix standard moins 60 $, donc le prix standard est de 480 $.",
+     "focus": "calcul / inférence"
+    },
+    {
+     "id": "p7-09-q3",
+     "prompt": "What is mentioned about the Elm Street location?",
+     "options": [
+      "It offers free training sessions.",
+      "Part of it will be temporarily unavailable.",
+      "It is the club’s newest location.",
+      "It will close permanently."
+     ],
+     "answer": 1,
+     "explanation": "La piscine y sera fermée pour travaux pendant tout le mois de mars.",
+     "focus": "reformulation"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "to renew",
+     "fr": "renouveler"
+    },
+    {
+     "en": "facilities",
+     "fr": "installations, équipements"
+    }
+   ]
+  },
+  {
+   "id": "p7-10",
+   "part": 7,
+   "difficulty": 1,
+   "theme": "E-mail interne",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "title": "From: IT Help Desk — To: All Staff — Subject: System maintenance tonight",
+     "text": "Please note that the company’s e-mail and file servers will be unavailable tonight from 11:00 p.m. to 3:00 a.m. while we install important security updates.\n\nPlease save your work and log out of all applications before you leave the office today.\n\nStaff working night shifts in the call center will be able to use a temporary e-mail account; login details have been sent to their supervisors.\n\nThank you for your cooperation."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-10-q1",
+     "prompt": "Why will the servers be unavailable?",
+     "options": [
+      "Security updates will be installed.",
+      "A power outage is expected.",
+      "The office is moving.",
+      "New computers are being delivered."
+     ],
+     "answer": 0,
+     "explanation": "« while we install important security updates ».",
+     "focus": "cause"
+    },
+    {
+     "id": "p7-10-q2",
+     "prompt": "What are night-shift employees told?",
+     "options": [
+      "They must log in from home.",
+      "They should not come to work.",
+      "They will receive new computers.",
+      "Their supervisors have received temporary access information."
+     ],
+     "answer": 3,
+     "explanation": "« login details have been sent to their supervisors ».",
+     "focus": "reformulation"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "to log out",
+     "fr": "se déconnecter"
+    },
+    {
+     "en": "login details",
+     "fr": "identifiants de connexion"
+    }
+   ]
+  },
+  {
+   "id": "p7-11",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "Avis client",
+   "set": "simple",
+   "passages": [
+    {
+     "kind": "avis en ligne",
+     "title": "Review: TravelPro X2 Noise-Cancelling Headphones ★★★★☆ — by Martin K., frequent traveler",
+     "text": "I bought these headphones before a long trip to Tokyo, and they made the twelve-hour flight much more pleasant. The noise cancellation is excellent: engine noise almost disappears. The battery lasted the entire flight with power to spare, and the headphones fold flat, so they fit easily into my backpack.\n\nMy only complaint concerns comfort: after about four hours, the ear cushions started to feel warm and a bit tight.\n\nAt $249, they aren’t cheap, but they’re $100 less than the leading competitor and perform almost as well. I would recommend them to anyone who travels often."
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-11-q1",
+     "prompt": "What does the reviewer like about the headphones?",
+     "options": [
+      "They come with a backpack.",
+      "They are very inexpensive.",
+      "They reduce background noise effectively.",
+      "They are designed for running."
+     ],
+     "answer": 2,
+     "explanation": "« The noise cancellation is excellent ».",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-11-q2",
+     "prompt": "What problem does the reviewer mention?",
+     "options": [
+      "The battery runs out quickly.",
+      "They become uncomfortable after a long time.",
+      "The sound quality is poor.",
+      "They are too heavy."
+     ],
+     "answer": 1,
+     "explanation": "Après quatre heures, les coussinets chauffent et serrent un peu.",
+     "focus": "reformulation"
+    },
+    {
+     "id": "p7-11-q3",
+     "prompt": "What is suggested about the leading competitor’s headphones?",
+     "options": [
+      "They have a longer battery life.",
+      "They are more comfortable.",
+      "They are no longer sold.",
+      "They cost about $349."
+     ],
+     "answer": 3,
+     "explanation": "249 $ + 100 $ = 349 $.",
+     "focus": "calcul / inférence"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "with power to spare",
+     "fr": "avec de la batterie en réserve"
+    },
+    {
+     "en": "complaint",
+     "fr": "reproche, plainte"
+    }
+   ]
+  },
+  {
+   "id": "p7-21",
+   "part": 7,
+   "difficulty": 3,
+   "theme": "Inscription à un salon",
+   "set": "double",
+   "passages": [
+    {
+     "kind": "page web",
+     "title": "International Logistics Summit — Rotterdam, 14–16 October",
+     "text": "Registration fees\n• Full pass (3 days): €690\n• Two-day pass: €520\n• One-day pass: €290\n\nEarly-bird discount: 15% off any pass booked before 31 August. Members of the European Freight Association receive an additional 10% off.\n\nWorkshops on Day 3 (16 October) are included only in the Full pass.\n\nHotel: discounted rooms are available at the Maas Hotel, next to the venue, until 15 September."
+    },
+    {
+     "kind": "e-mail",
+     "title": "From: Anna Kowalczyk — To: registration@ils-summit.eu — Date: 3 September — Subject: Registration",
+     "text": "Hello,\n\nI would like to register for the summit. I will attend the first two days only, as I have to be back in Warsaw for a board meeting on 16 October. I am a member of the European Freight Association (membership number EFA-20417).\n\nCould you also tell me whether rooms are still available at the Maas Hotel for the nights of 13 and 14 October?\n\nKind regards,\nAnna Kowalczyk\nOperations Manager, Vistula Transport"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-21-q1",
+     "prompt": "What is indicated about the workshops?",
+     "options": [
+      "They are held at the Maas Hotel.",
+      "They are free for all participants.",
+      "They must be booked before 31 August.",
+      "They take place on the last day of the summit."
+     ],
+     "answer": 3,
+     "explanation": "« Workshops on Day 3 (16 October) » : le dernier jour.",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-21-q2",
+     "prompt": "Why will Ms. Kowalczyk not attend the entire summit?",
+     "options": [
+      "She is leading a workshop.",
+      "She has another commitment.",
+      "Her company has a limited budget.",
+      "The full pass is sold out."
+     ],
+     "answer": 1,
+     "explanation": "Elle a un conseil d’administration à Varsovie le 16 octobre.",
+     "focus": "reformulation"
+    },
+    {
+     "id": "p7-21-q3",
+     "prompt": "Which pass will Ms. Kowalczyk most likely purchase?",
+     "options": [
+      "A workshop pass",
+      "The two-day pass",
+      "The full pass",
+      "The one-day pass"
+     ],
+     "answer": 1,
+     "explanation": "Elle n’assistera qu’aux deux premiers jours.",
+     "focus": "inférence"
+    },
+    {
+     "id": "p7-21-q4",
+     "prompt": "What discount will Ms. Kowalczyk most likely receive?",
+     "options": [
+      "No discount",
+      "A 10% membership discount",
+      "Both discounts",
+      "A 15% early-bird discount"
+     ],
+     "answer": 1,
+     "explanation": "Elle écrit le 3 septembre, après la date limite du tarif early-bird (31 août), mais elle est membre de l’association : seulement 10 %.",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-21-q5",
+     "prompt": "What is suggested about Ms. Kowalczyk’s hotel request?",
+     "options": [
+      "She works for the Maas Hotel.",
+      "She sent it before the hotel discount deadline.",
+      "She wants to stay for three nights.",
+      "The hotel is fully booked."
+     ],
+     "answer": 1,
+     "explanation": "Les chambres à tarif réduit sont proposées jusqu’au 15 septembre ; elle écrit le 3 septembre.",
+     "focus": "croisement de documents"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "early-bird discount",
+     "fr": "tarif réservation anticipée"
+    },
+    {
+     "en": "venue",
+     "fr": "lieu (de l’événement)"
+    },
+    {
+     "en": "freight",
+     "fr": "fret"
+    }
+   ]
+  },
+  {
+   "id": "p7-22",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "Formation des équipages",
+   "set": "double",
+   "passages": [
+    {
+     "kind": "note de service",
+     "title": "To: All pilots and cabin crew — From: Training Department, NordAir — Subject: Recurrent training, spring session",
+     "text": "All flight crew members whose last recurrent training took place before March of last year must complete the spring session.\n\nSessions take place at our training center in Copenhagen. Pilots attend two days (simulator and classroom); cabin crew attend one day (safety and first aid).\n\nPlease register through the crew portal no later than February 10. Accommodation will be provided for crew members based outside Copenhagen."
+    },
+    {
+     "kind": "formulaire",
+     "title": "NordAir Crew Portal — Registration confirmation",
+     "text": "Name: Erik Halvorsen\nPosition: First Officer\nBase: Oslo\nSession dates: 17–18 March\nAccommodation: Hotel Kastrup, 2 nights (16–17 March)\nRegistered on: 12 February\nNote: late registration — approved by Chief Pilot"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-22-q1",
+     "prompt": "What is the purpose of the memo?",
+     "options": [
+      "To announce new routes",
+      "To recruit new pilots",
+      "To describe a new uniform",
+      "To inform crew members about required training"
+     ],
+     "answer": 3,
+     "explanation": "La note annonce la session de formation périodique obligatoire.",
+     "focus": "objectif"
+    },
+    {
+     "id": "p7-22-q2",
+     "prompt": "How long does the training last for cabin crew?",
+     "options": [
+      "One week",
+      "Three days",
+      "One day",
+      "Two days"
+     ],
+     "answer": 2,
+     "explanation": "« cabin crew attend one day ».",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-22-q3",
+     "prompt": "What is indicated about Mr. Halvorsen?",
+     "options": [
+      "He registered after the deadline.",
+      "He is the chief pilot.",
+      "He works as a flight attendant.",
+      "He is based in Copenhagen."
+     ],
+     "answer": 0,
+     "explanation": "Inscrit le 12 février, après la date limite du 10 février (« late registration »).",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-22-q4",
+     "prompt": "Why most likely is accommodation provided for Mr. Halvorsen?",
+     "options": [
+      "He is based outside Copenhagen.",
+      "He is a training instructor.",
+      "He requested a hotel upgrade.",
+      "His session lasts a week."
+     ],
+     "answer": 0,
+     "explanation": "Sa base est Oslo ; l’hébergement est fourni aux équipages basés hors de Copenhague.",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-22-q5",
+     "prompt": "In the form, the word \"approved\" is closest in meaning to",
+     "options": [
+      "authorized",
+      "proven",
+      "improved",
+      "tested"
+     ],
+     "answer": 0,
+     "explanation": "« approved by Chief Pilot » = autorisé par le chef pilote.",
+     "focus": "sens en contexte"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "recurrent training",
+     "fr": "formation périodique (maintien des compétences)"
+    },
+    {
+     "en": "first officer",
+     "fr": "copilote, officier pilote de ligne"
+    },
+    {
+     "en": "accommodation",
+     "fr": "hébergement"
+    }
+   ]
+  },
+  {
+   "id": "p7-31",
+   "part": 7,
+   "difficulty": 3,
+   "theme": "Organisation d’un dîner d’affaires",
+   "set": "triple",
+   "passages": [
+    {
+     "kind": "page web",
+     "title": "La Terrasse — Private Dining",
+     "text": "Our restaurant offers three private rooms for business events:\n• The Garden Room (up to 20 guests)\n• The Wine Cellar (up to 35 guests)\n• The Panorama Room (up to 60 guests, with river view)\n\nSet menus: Classic €45 per person · Signature €62 per person · Chef’s Tasting €85 per person\n\nBookings for groups of more than 30 require a deposit of 20%. Audio-visual equipment is available in the Panorama Room only."
+    },
+    {
+     "kind": "e-mail",
+     "title": "From: Julien Marchetti — To: events@laterrasse.fr — Date: 2 May — Subject: Company dinner",
+     "text": "Hello,\n\nI’m organizing a dinner for our sales team on 23 May. We will be 32 people, and our sales director would like to show a short video during the evening, so we will need a projector and a screen. Our budget for food is about €60 per person.\n\nCould you confirm availability?\n\nBest,\nJulien Marchetti, Hallan Pharmaceuticals"
+    },
+    {
+     "kind": "e-mail",
+     "title": "From: Claire Dumont — To: Julien Marchetti — Date: 3 May — Subject: RE: Company dinner",
+     "text": "Dear Mr. Marchetti,\n\nThank you for your inquiry. The room you need is available on 23 May. Given your budget, I suggest our Classic menu; however, our chef can add a dessert buffet for an extra €12 per person, which would keep you just within your budget.\n\nTo confirm the booking, please pay the deposit by 10 May.\n\nKind regards,\nClaire Dumont, Events Coordinator"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-31-q1",
+     "prompt": "What is suggested about the Garden Room?",
+     "options": [
+      "It is too small for Mr. Marchetti’s group.",
+      "It is the most expensive room.",
+      "It has a view of the river.",
+      "It has audio-visual equipment."
+     ],
+     "answer": 0,
+     "explanation": "Elle accueille 20 personnes au maximum ; le groupe en compte 32.",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-31-q2",
+     "prompt": "Which room will Mr. Marchetti’s group most likely use?",
+     "options": [
+      "The Wine Cellar",
+      "The Garden Room",
+      "The Panorama Room",
+      "The main dining room"
+     ],
+     "answer": 2,
+     "explanation": "Ils ont besoin d’un projecteur, disponible uniquement dans la Panorama Room (qui accueille aussi 32 personnes).",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-31-q3",
+     "prompt": "Why must Mr. Marchetti pay a deposit?",
+     "options": [
+      "He needs a projector.",
+      "He chose a special menu.",
+      "His group has more than 30 people.",
+      "He booked less than a month in advance."
+     ],
+     "answer": 2,
+     "explanation": "Un acompte est exigé pour les groupes de plus de 30 personnes.",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-31-q4",
+     "prompt": "How much would the meal cost per person with Ms. Dumont’s suggestion?",
+     "options": [
+      "€62",
+      "€45",
+      "€74",
+      "€57"
+     ],
+     "answer": 3,
+     "explanation": "Menu Classic (45 €) + buffet de desserts (12 €) = 57 €, sous le budget de 60 €.",
+     "focus": "calcul"
+    },
+    {
+     "id": "p7-31-q5",
+     "prompt": "By when must the deposit be paid?",
+     "options": [
+      "May 3",
+      "May 2",
+      "May 10",
+      "May 23"
+     ],
+     "answer": 2,
+     "explanation": "« please pay the deposit by 10 May ».",
+     "focus": "détail"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "deposit",
+     "fr": "acompte"
+    },
+    {
+     "en": "set menu",
+     "fr": "menu à prix fixe"
+    },
+    {
+     "en": "within budget",
+     "fr": "dans le budget"
+    }
+   ]
+  },
+  {
+   "id": "p7-32",
+   "part": 7,
+   "difficulty": 3,
+   "theme": "Recrutement aéroportuaire",
+   "set": "triple",
+   "passages": [
+    {
+     "kind": "offre d’emploi",
+     "title": "Alpine Regional Airport is hiring: Ramp Operations Supervisor",
+     "text": "Location: Innsbruck\n\nDuties: coordinate baggage loading teams, ensure aircraft turnaround within scheduled times, enforce safety procedures on the apron.\n\nRequirements: 3+ years of experience in ground handling, including at least one year in a supervisory role; good command of English and German; valid driving license.\n\nInterviews will be held in Innsbruck during the week of 9 June. Apply by 25 May."
+    },
+    {
+     "kind": "e-mail",
+     "title": "From: Lukas Brenner — Date: 20 May — Subject: Application, Ramp Operations Supervisor",
+     "text": "Dear Hiring Manager,\n\nPlease find attached my application for the position of Ramp Operations Supervisor. I have worked in ground handling at Salzburg Airport for four years, and for the past eighteen months I have led a team of twelve baggage handlers. I am a native German speaker and use English daily with airline crews.\n\nPlease note that I will be on a training course in Vienna from 9 to 11 June.\n\nYours faithfully,\nLukas Brenner"
+    },
+    {
+     "kind": "planning",
+     "title": "Interview schedule — Ramp Operations Supervisor (Room 2.14, Terminal Building)",
+     "text": "Monday 9 June: 10:00 S. Keller · 14:00 M. Ruiz\nTuesday 10 June: 10:00 A. Hofer\nThursday 12 June: 09:30 L. Brenner · 11:00 T. Novak\nFriday 13 June: 10:00 P. Weiss"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-32-q1",
+     "prompt": "What is one duty of the position?",
+     "options": [
+      "Training new pilots",
+      "Repairing aircraft engines",
+      "Making sure aircraft are ready on time",
+      "Selling tickets"
+     ],
+     "answer": 2,
+     "explanation": "« ensure aircraft turnaround within scheduled times ».",
+     "focus": "reformulation"
+    },
+    {
+     "id": "p7-32-q2",
+     "prompt": "What is indicated about Mr. Brenner?",
+     "options": [
+      "He currently works at Innsbruck Airport.",
+      "He meets the supervisory experience requirement.",
+      "He applied after the deadline.",
+      "He does not speak German."
+     ],
+     "answer": 1,
+     "explanation": "Il encadre une équipe depuis 18 mois (au moins un an exigé) et a quatre ans d’expérience.",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-32-q3",
+     "prompt": "Why most likely was Mr. Brenner’s interview scheduled for Thursday?",
+     "options": [
+      "He lives in Innsbruck.",
+      "The other days were fully booked.",
+      "He requested a morning interview.",
+      "He is unavailable earlier in the week."
+     ],
+     "answer": 3,
+     "explanation": "Il est en formation à Vienne du 9 au 11 juin ; son entretien est le 12.",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-32-q4",
+     "prompt": "How many candidates will be interviewed on 9 June?",
+     "options": [
+      "One",
+      "Four",
+      "Two",
+      "Three"
+     ],
+     "answer": 2,
+     "explanation": "S. Keller et M. Ruiz le lundi 9 juin.",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-32-q5",
+     "prompt": "In the e-mail, the word \"led\" is closest in meaning to",
+     "options": [
+      "joined",
+      "followed",
+      "replaced",
+      "managed"
+     ],
+     "answer": 3,
+     "explanation": "« I have led a team » = j’ai dirigé une équipe.",
+     "focus": "sens en contexte"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "turnaround",
+     "fr": "escale, rotation (temps au sol)"
+    },
+    {
+     "en": "apron",
+     "fr": "aire de trafic"
+    },
+    {
+     "en": "ground handling",
+     "fr": "assistance en escale"
+    }
+   ]
+  },
+  {
+   "id": "p7-33",
+   "part": 7,
+   "difficulty": 2,
+   "theme": "Commande et réclamation",
+   "set": "triple",
+   "passages": [
+    {
+     "kind": "publicité",
+     "title": "SolarMax Home Kits — Power your home with the sun!",
+     "text": "• Kit S (2 panels): $1,200 — ideal for small apartments\n• Kit M (4 panels): $2,100 — for homes up to 100 m²\n• Kit L (8 panels): $3,900 — for large homes\n\nAll kits include a battery and a 10-year warranty. Free installation for orders placed before June 30. Order online at solarmax.com."
+    },
+    {
+     "kind": "confirmation de commande",
+     "title": "Order #SM-55812",
+     "text": "Date: June 24\nCustomer: Grace Liu, 18 Birch Avenue, Portland\nItem: SolarMax Kit M (4 panels)\nPrice: $2,100\nInstallation: $0\nEstimated delivery: July 8\nInstallation appointment: to be scheduled by our technician team"
+    },
+    {
+     "kind": "e-mail",
+     "title": "From: Grace Liu — To: support@solarmax.com — Date: July 15 — Subject: Order #SM-55812",
+     "text": "Hello,\n\nMy kit was delivered on July 8 as promised, but no one has contacted me yet to schedule the installation.\n\nI would also like to know whether I can add two more panels to my kit, as I am building an extension to my house. Please let me know the price.\n\nRegards,\nGrace Liu"
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-33-q1",
+     "prompt": "What is included with every kit?",
+     "options": [
+      "An extra panel",
+      "A 20-year warranty",
+      "A battery",
+      "Free maintenance"
+     ],
+     "answer": 2,
+     "explanation": "« All kits include a battery and a 10-year warranty ».",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-33-q2",
+     "prompt": "Why did Ms. Liu not pay for installation?",
+     "options": [
+      "She used a discount code.",
+      "She ordered before a certain date.",
+      "She bought the largest kit.",
+      "She installed the kit herself."
+     ],
+     "answer": 1,
+     "explanation": "Commande du 24 juin, avant le 30 juin : installation gratuite.",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-33-q3",
+     "prompt": "What is suggested about Ms. Liu’s home?",
+     "options": [
+      "It is probably 100 m² or smaller.",
+      "It is a small apartment.",
+      "It already has eight solar panels.",
+      "It is located in Seattle."
+     ],
+     "answer": 0,
+     "explanation": "Elle a choisi le kit M, prévu pour les logements jusqu’à 100 m².",
+     "focus": "croisement de documents"
+    },
+    {
+     "id": "p7-33-q4",
+     "prompt": "What problem does Ms. Liu mention?",
+     "options": [
+      "Her kit arrived late.",
+      "She has not been contacted about the installation.",
+      "Some panels are damaged.",
+      "She was charged twice."
+     ],
+     "answer": 1,
+     "explanation": "« no one has contacted me yet to schedule the installation ». La livraison, elle, était à l’heure.",
+     "focus": "détail"
+    },
+    {
+     "id": "p7-33-q5",
+     "prompt": "If her request is accepted, how many panels will Ms. Liu’s system have?",
+     "options": [
+      "Eight",
+      "Six",
+      "Four",
+      "Two"
+     ],
+     "answer": 1,
+     "explanation": "4 panneaux (kit M) + 2 panneaux supplémentaires = 6.",
+     "focus": "calcul"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "warranty",
+     "fr": "garantie"
+    },
+    {
+     "en": "extension (house)",
+     "fr": "agrandissement"
+    }
+   ]
+  }
+ ]
+}

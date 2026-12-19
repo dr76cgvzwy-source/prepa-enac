@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "id": "p1-01", "part": 1, "difficulty": 1, "theme": "Bureau", "voices": ["W-US"],
+      "scene": "Une femme est assise à un bureau et tape sur le clavier d'un ordinateur. À côté d'elle : une tasse et une petite plante.",
+      "questions": [{ "id": "p1-01-q1", "options": ["She's watering a plant.", "She's typing on a keyboard.", "She's drinking from a cup.", "She's hanging up a picture."], "answer": 1,
+        "explanation": "Elle tape (typing) sur le clavier. La plante et la tasse sont visibles, mais personne ne les utilise : piège classique des objets présents sur la photo.", "focus": "action en cours" }],
+      "vocab": [{ "en": "to water a plant", "fr": "arroser une plante" }, { "en": "to hang up a picture", "fr": "accrocher un tableau" }]
+    },
+    {
+      "id": "p1-02", "part": 1, "difficulty": 1, "theme": "Bâtiment / travaux", "voices": ["M-GB"],
+      "scene": "Un homme, debout sur un escabeau, remplace une ampoule au plafond d'un couloir.",
+      "questions": [{ "id": "p1-02-q1", "options": ["A man is climbing down some stairs.", "A man is painting a wall.", "A man is replacing a light bulb.", "A man is folding a ladder."], "answer": 2,
+        "explanation": "Il remplace une ampoule (light bulb). « ladder » (échelle) est bien sur la photo, mais il ne la plie pas (folding).", "focus": "action en cours" }],
+      "vocab": [{ "en": "light bulb", "fr": "ampoule" }, { "en": "ladder", "fr": "échelle, escabeau" }]
+    },
+    {
+      "id": "p1-03", "part": 1, "difficulty": 2, "theme": "Rue / transport", "voices": ["W-AU"],
+      "scene": "Plusieurs voitures sont garées en file le long d'un trottoir. Personne n'est visible.",
+      "questions": [{ "id": "p1-03-q1", "options": ["Some cars are being washed.", "Drivers are getting out of their cars.", "A road is being repaved.", "Some vehicles are parked along the curb."], "answer": 3,
+        "explanation": "Photo sans personne : les phrases avec des gens (drivers) ou une action en cours (are being washed, is being repaved) sont fausses. « parked along the curb » = garés le long du trottoir.", "focus": "photo sans personnage" }],
+      "vocab": [{ "en": "curb (GB: kerb)", "fr": "bord du trottoir" }, { "en": "to repave", "fr": "refaire le revêtement" }]
+    },
+    {
+      "id": "p1-04", "part": 1, "difficulty": 1, "theme": "Restaurant", "voices": ["M-US"],
+      "scene": "Dans un restaurant, un serveur verse de l'eau dans le verre d'une cliente assise à table.",
+      "questions": [{ "id": "p1-04-q1", "options": ["A waiter is pouring water into a glass.", "A woman is setting the table.", "The diners are reading menus.", "A server is clearing some plates."], "answer": 0,
+        "explanation": "Le serveur verse (pouring) de l'eau. « clearing plates » (débarrasser) et « setting the table » (mettre la table) sont d'autres actions de restaurant, non visibles.", "focus": "action en cours" }],
+      "vocab": [{ "en": "to pour", "fr": "verser" }, { "en": "to clear the table", "fr": "débarrasser la table" }]
+    },
+    {
+      "id": "p1-05", "part": 1, "difficulty": 2, "theme": "Aéroport", "voices": ["W-GB"],
+      "scene": "Dans un aéroport, des valises et des sacs sont alignés sur un tapis roulant à bagages. Personne au premier plan.",
+      "questions": [{ "id": "p1-05-q1", "options": ["Passengers are boarding an airplane.", "Luggage has been placed on a conveyor belt.", "A traveler is opening a suitcase.", "Some bags are being weighed at a counter."], "answer": 1,
+        "explanation": "« has been placed » décrit un état (les bagages sont posés), ce qui convient à une photo sans personne. « are being weighed » suppose une action en cours.", "focus": "passif : has been / is being" }],
+      "vocab": [{ "en": "conveyor belt", "fr": "tapis roulant" }, { "en": "to weigh", "fr": "peser" }]
+    },
+    {
+      "id": "p1-06", "part": 1, "difficulty": 2, "theme": "Chantier", "voices": ["M-AU"],
+      "scene": "Sur un chantier, deux ouvriers portant un casque examinent un plan déplié sur le capot d'une camionnette.",
+      "questions": [{ "id": "p1-06-q1", "options": ["The workers are taking off their helmets.", "A truck is being loaded with bricks.", "Two people are looking at a document.", "A plan is being pinned to a wall."], "answer": 2,
+        "explanation": "Ils regardent un document (le plan). Ils portent leur casque (wearing) mais ne l'enlèvent pas (taking off).", "focus": "reformulation (plan → document)" }],
+      "vocab": [{ "en": "to take off (a helmet)", "fr": "enlever (un casque)" }, { "en": "to load", "fr": "charger" }]
+    },
+    {
+      "id": "p1-07", "part": 1, "difficulty": 3, "theme": "Bureau", "voices": ["W-CA"],
+      "scene": "Une salle de réunion vide : une longue table au centre et des chaises empilées contre un mur.",
+      "questions": [{ "id": "p1-07-q1", "options": ["Some chairs have been stacked against a wall.", "People are gathered around a table.", "A table is being moved into a room.", "Some chairs are arranged in a circle."], "answer": 0,
+        "explanation": "« have been stacked » (ont été empilées) décrit le résultat visible. « is being moved » exigerait quelqu'un en train de déplacer la table.", "focus": "passif : have been / is being" }],
+      "vocab": [{ "en": "to stack", "fr": "empiler" }, { "en": "to be gathered", "fr": "être rassemblés" }]
+    },
+    {
+      "id": "p1-08", "part": 1, "difficulty": 1, "theme": "Extérieur", "voices": ["M-US"],
+      "scene": "Un homme fait du vélo sur un chemin qui longe une rivière. Des arbres bordent le chemin.",
+      "questions": [{ "id": "p1-08-q1", "options": ["A man is repairing a bicycle.", "A man is swimming in a river.", "A cyclist is riding along a path.", "Some trees are being cut down."], "answer": 2,
+        "explanation": "Un cycliste roule le long d'un chemin (riding along a path). Les autres phrases reprennent des éléments de la photo (vélo, rivière, arbres) avec une mauvaise action.", "focus": "action en cours" }],
+      "vocab": [{ "en": "to ride along", "fr": "rouler le long de" }, { "en": "to cut down a tree", "fr": "abattre un arbre" }]
+    },
+    {
+      "id": "p1-09", "part": 1, "difficulty": 2, "theme": "Commerce", "voices": ["W-US"],
+      "scene": "Dans un magasin, une femme regarde l'étiquette de prix d'un vêtement suspendu à un portant.",
+      "questions": [{ "id": "p1-09-q1", "options": ["A woman is trying on a jacket.", "A woman is checking a price tag.", "Some clothes are being folded.", "A cashier is handing over a receipt."], "answer": 1,
+        "explanation": "Elle vérifie (checking) l'étiquette de prix (price tag). « trying on » = essayer un vêtement sur soi, ce qu'elle ne fait pas.", "focus": "vocabulaire du commerce" }],
+      "vocab": [{ "en": "to try on", "fr": "essayer (un vêtement)" }, { "en": "price tag", "fr": "étiquette de prix" }, { "en": "receipt", "fr": "reçu, ticket de caisse" }]
+    },
+    {
+      "id": "p1-10", "part": 1, "difficulty": 3, "theme": "Aéroport", "voices": ["M-GB"],
+      "scene": "Un avion de ligne est stationné à une porte d'embarquement. Une passerelle est reliée à l'appareil et un camion-citerne d'avitaillement est garé à côté.",
+      "questions": [{ "id": "p1-10-q1", "options": ["An aircraft is taking off from a runway.", "A jet bridge is connected to an airplane.", "Passengers are walking across the tarmac.", "A mechanic is climbing onto a wing."], "answer": 1,
+        "explanation": "La passerelle (jet bridge) est reliée à l'avion. L'avion est à l'arrêt, il ne décolle pas (taking off), et aucune personne n'est décrite.", "focus": "vocabulaire aéroportuaire" }],
+      "vocab": [{ "en": "jet bridge", "fr": "passerelle d'embarquement" }, { "en": "tarmac / apron", "fr": "aire de stationnement" }]
+    },
+    {
+      "id": "p1-11", "part": 1, "difficulty": 1, "theme": "Bureau", "voices": ["W-AU"],
+      "scene": "Une femme debout montre un graphique projeté sur un écran. Des collègues assis la regardent.",
+      "questions": [{ "id": "p1-11-q1", "options": ["A woman is giving a presentation.", "A screen is being installed.", "The audience is leaving the room.", "A woman is turning off a projector."], "answer": 0,
+        "explanation": "Elle fait une présentation (giving a presentation). Le public est assis, il ne quitte pas la salle.", "focus": "action en cours" }],
+      "vocab": [{ "en": "to give a presentation", "fr": "faire une présentation" }, { "en": "to turn off", "fr": "éteindre" }]
+    },
+    {
+      "id": "p1-12", "part": 1, "difficulty": 2, "theme": "Entrepôt", "voices": ["M-CA"],
+      "scene": "Dans un entrepôt, des cartons sont empilés sur une palette. Un chariot élévateur est garé à côté, sans conducteur.",
+      "questions": [{ "id": "p1-12-q1", "options": ["A forklift is lifting some boxes.", "Some boxes are stacked on a pallet.", "A worker is sealing a package.", "Shelves are being assembled."], "answer": 1,
+        "explanation": "Les cartons sont empilés sur une palette (stacked on a pallet). Le chariot élévateur (forklift) est à l'arrêt : il ne soulève rien.", "focus": "état / action" }],
+      "vocab": [{ "en": "forklift", "fr": "chariot élévateur" }, { "en": "pallet", "fr": "palette" }, { "en": "to seal a package", "fr": "fermer un colis" }]
+    }
+  ]
+}

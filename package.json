@@ -1,0 +1,32 @@
+{
+  "name": "prepa-enac",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Appli de préparation au concours ENAC EPL/U (TOEIC, Pilotest, planning, oral)",
+  "scripts": {
+    "start": "vite build && vite preview --open",
+    "dev": "vite --open",
+    "build": "tsc --noEmit && vite build",
+    "telephone": "vite build && vite preview --host",
+    "test": "vitest run",
+    "verifier": "vitest run src/data"
+  },
+  "dependencies": {
+    "idb-keyval": "^6.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

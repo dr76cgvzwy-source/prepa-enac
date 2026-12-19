@@ -1,0 +1,1159 @@
+{
+ "items": [
+  {
+   "id": "p5-01",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-01-q1",
+     "prompt": "The new marketing director will ___ her first presentation to the board next Monday.",
+     "options": [
+      "give",
+      "giving",
+      "gives",
+      "given"
+     ],
+     "answer": 0,
+     "explanation": "Après le modal « will », on emploie la base verbale sans « to ».",
+     "focus": "modal + base verbale"
+    }
+   ]
+  },
+  {
+   "id": "p5-02",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : prépositions",
+   "questions": [
+    {
+     "id": "p5-02-q1",
+     "prompt": "All employees are required to submit their timesheets ___ Friday at 5 p.m.",
+     "options": [
+      "since",
+      "by",
+      "until",
+      "during"
+     ],
+     "answer": 1,
+     "explanation": "« by » = au plus tard à une date limite. « until » exprime une action qui dure jusqu’à ce moment.",
+     "focus": "by / until"
+    }
+   ]
+  },
+  {
+   "id": "p5-03",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : prépositions",
+   "questions": [
+    {
+     "id": "p5-03-q1",
+     "prompt": "Ms. Tanaka has worked for the company ___ 2015.",
+     "options": [
+      "for",
+      "during",
+      "from",
+      "since"
+     ],
+     "answer": 3,
+     "explanation": "Present perfect + point de départ précis → « since ». « for » s’emploie avec une durée (for ten years).",
+     "focus": "since / for"
+    }
+   ]
+  },
+  {
+   "id": "p5-04",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-04-q1",
+     "prompt": "Because of the heavy rain, the outdoor concert was ___ until next weekend.",
+     "options": [
+      "postponing",
+      "postponed",
+      "postpone",
+      "postpones"
+     ],
+     "answer": 1,
+     "explanation": "Voix passive : be (was) + participe passé. Le concert subit l’action.",
+     "focus": "voix passive"
+    }
+   ]
+  },
+  {
+   "id": "p5-05",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : pronoms et déterminants",
+   "questions": [
+    {
+     "id": "p5-05-q1",
+     "prompt": "The sales team exceeded ___ target by fifteen percent this quarter.",
+     "options": [
+      "it",
+      "its",
+      "itself",
+      "it's"
+     ],
+     "answer": 1,
+     "explanation": "« its » est le déterminant possessif. « it’s » = it is.",
+     "focus": "its / it’s"
+    }
+   ]
+  },
+  {
+   "id": "p5-06",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-06-q1",
+     "prompt": "Please read the safety instructions ___ before operating the machine.",
+     "options": [
+      "care",
+      "careful",
+      "carefully",
+      "caring"
+     ],
+     "answer": 2,
+     "explanation": "Il faut un adverbe pour modifier le verbe « read ».",
+     "focus": "adverbe"
+    }
+   ]
+  },
+  {
+   "id": "p5-07",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-07-q1",
+     "prompt": "If the shipment ___ on time, we would not have lost the contract.",
+     "options": [
+      "arrived",
+      "has arrived",
+      "had arrived",
+      "would arrive"
+     ],
+     "answer": 2,
+     "explanation": "Conditionnel passé (3e type) : if + past perfect, would have + participe passé.",
+     "focus": "conditionnel 3e type"
+    }
+   ]
+  },
+  {
+   "id": "p5-08",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : prépositions",
+   "questions": [
+    {
+     "id": "p5-08-q1",
+     "prompt": "The hotel offers a free shuttle service ___ the airport and the city center.",
+     "options": [
+      "along",
+      "between",
+      "among",
+      "through"
+     ],
+     "answer": 1,
+     "explanation": "« between A and B » pour deux éléments ; « among » pour plus de deux.",
+     "focus": "between / among"
+    }
+   ]
+  },
+  {
+   "id": "p5-09",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-09-q1",
+     "prompt": "Mr. Garcia is the most ___ candidate we have interviewed so far.",
+     "options": [
+      "qualification",
+      "qualified",
+      "qualifying",
+      "qualify"
+     ],
+     "answer": 1,
+     "explanation": "Il faut un adjectif devant le nom « candidate » : qualified = qualifié.",
+     "focus": "adjectif"
+    }
+   ]
+  },
+  {
+   "id": "p5-10",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-10-q1",
+     "prompt": "___ the price increase, sales of the new model remained strong.",
+     "options": [
+      "Because",
+      "Although",
+      "Despite",
+      "However"
+     ],
+     "answer": 2,
+     "explanation": "« Despite » + nom. « Although » serait suivi d’une proposition (sujet + verbe).",
+     "focus": "despite / although"
+    }
+   ]
+  },
+  {
+   "id": "p5-11",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : prépositions",
+   "questions": [
+    {
+     "id": "p5-11-q1",
+     "prompt": "The board of directors will announce its decision ___ the merger next week.",
+     "options": [
+      "regard",
+      "regarded",
+      "regards",
+      "regarding"
+     ],
+     "answer": 3,
+     "explanation": "« regarding » = concernant, au sujet de (préposition).",
+     "focus": "regarding"
+    }
+   ]
+  },
+  {
+   "id": "p5-12",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : pronoms et déterminants",
+   "questions": [
+    {
+     "id": "p5-12-q1",
+     "prompt": "Customers who wish to return an item must present ___ original receipt.",
+     "options": [
+      "they",
+      "them",
+      "theirs",
+      "their"
+     ],
+     "answer": 3,
+     "explanation": "Déterminant possessif devant un nom : their receipt.",
+     "focus": "possessif"
+    }
+   ]
+  },
+  {
+   "id": "p5-13",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-13-q1",
+     "prompt": "Neither the manager ___ her assistant was available to answer the client’s questions.",
+     "options": [
+      "and",
+      "nor",
+      "or",
+      "but"
+     ],
+     "answer": 1,
+     "explanation": "Structure fixe : neither … nor (ni … ni). either … or.",
+     "focus": "neither … nor"
+    }
+   ]
+  },
+  {
+   "id": "p5-14",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-14-q1",
+     "prompt": "The new software allows users to ___ data more efficiently than before.",
+     "options": [
+      "analysis",
+      "analyze",
+      "analyst",
+      "analytical"
+     ],
+     "answer": 1,
+     "explanation": "Après « to », il faut un verbe à la base verbale.",
+     "focus": "verbe"
+    }
+   ]
+  },
+  {
+   "id": "p5-15",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : relatives et participes",
+   "questions": [
+    {
+     "id": "p5-15-q1",
+     "prompt": "The training program is designed for employees ___ want to improve their leadership skills.",
+     "options": [
+      "whom",
+      "who",
+      "whose",
+      "which"
+     ],
+     "answer": 1,
+     "explanation": "Pronom relatif sujet pour des personnes : who.",
+     "focus": "pronom relatif"
+    }
+   ]
+  },
+  {
+   "id": "p5-16",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-16-q1",
+     "prompt": "We look forward to ___ you at our annual conference in Vienna.",
+     "options": [
+      "see",
+      "seeing",
+      "seen",
+      "be seen"
+     ],
+     "answer": 1,
+     "explanation": "« look forward to » : « to » est ici une préposition, donc suivie de -ing.",
+     "focus": "look forward to + -ing"
+    }
+   ]
+  },
+  {
+   "id": "p5-17",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-17-q1",
+     "prompt": "Applicants must have at least three years of ___ experience in project management.",
+     "options": [
+      "relevant",
+      "relevance",
+      "relevancy",
+      "relevantly"
+     ],
+     "answer": 0,
+     "explanation": "Adjectif devant le nom « experience » : relevant = pertinent.",
+     "focus": "adjectif"
+    }
+   ]
+  },
+  {
+   "id": "p5-18",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-18-q1",
+     "prompt": "By the time the CEO arrived, the meeting ___ already.",
+     "options": [
+      "was starting",
+      "started",
+      "has started",
+      "had started"
+     ],
+     "answer": 3,
+     "explanation": "Action antérieure à une autre action passée → past perfect.",
+     "focus": "past perfect"
+    }
+   ]
+  },
+  {
+   "id": "p5-19",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-19-q1",
+     "prompt": "The company’s profits rose ___ in the third quarter, thanks to strong export sales.",
+     "options": [
+      "significantly",
+      "significance",
+      "signify",
+      "significant"
+     ],
+     "answer": 0,
+     "explanation": "Adverbe pour modifier le verbe « rose ».",
+     "focus": "adverbe"
+    }
+   ]
+  },
+  {
+   "id": "p5-20",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-20-q1",
+     "prompt": "Please ___ the attached document and return it signed by Friday.",
+     "options": [
+      "reviewing",
+      "reviewed",
+      "review",
+      "reviewer"
+     ],
+     "answer": 2,
+     "explanation": "Impératif (consigne) : base verbale après « Please ».",
+     "focus": "impératif"
+    }
+   ]
+  },
+  {
+   "id": "p5-21",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-21-q1",
+     "prompt": "The museum will remain closed to the public ___ the renovation work is completed.",
+     "options": [
+      "during",
+      "while",
+      "by",
+      "until"
+     ],
+     "answer": 3,
+     "explanation": "« until » + proposition = jusqu’à ce que. « by » et « during » ne sont pas des conjonctions.",
+     "focus": "until"
+    }
+   ]
+  },
+  {
+   "id": "p5-22",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Lexique : collocations",
+   "questions": [
+    {
+     "id": "p5-22-q1",
+     "prompt": "Our technicians are available ___ the clock to assist customers with any problems.",
+     "options": [
+      "over",
+      "across",
+      "through",
+      "around"
+     ],
+     "answer": 3,
+     "explanation": "Expression figée : « around the clock » = 24 h sur 24.",
+     "focus": "expression figée"
+    }
+   ]
+  },
+  {
+   "id": "p5-23",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-23-q1",
+     "prompt": "The proposal was rejected ___ it did not meet the budget requirements.",
+     "options": [
+      "due to",
+      "so that",
+      "because",
+      "because of"
+     ],
+     "answer": 2,
+     "explanation": "« because » + proposition (sujet + verbe). « because of » et « due to » + nom.",
+     "focus": "because / because of"
+    }
+   ]
+  },
+  {
+   "id": "p5-24",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-24-q1",
+     "prompt": "The new branch office will be ___ located near the central train station.",
+     "options": [
+      "conveniently",
+      "convene",
+      "convenience",
+      "convenient"
+     ],
+     "answer": 0,
+     "explanation": "Adverbe devant le participe « located » : idéalement situé.",
+     "focus": "adverbe"
+    }
+   ]
+  },
+  {
+   "id": "p5-25",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Lexique : collocations",
+   "questions": [
+    {
+     "id": "p5-25-q1",
+     "prompt": "Mr. Lee asked his assistant to ___ a meeting with the suppliers for Tuesday.",
+     "options": [
+      "attend",
+      "assist",
+      "adjust",
+      "arrange"
+     ],
+     "answer": 3,
+     "explanation": "« arrange a meeting » = organiser une réunion. « attend » = y assister.",
+     "focus": "collocation"
+    }
+   ]
+  },
+  {
+   "id": "p5-26",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : prépositions",
+   "questions": [
+    {
+     "id": "p5-26-q1",
+     "prompt": "Ticket holders are advised to arrive at least thirty minutes ___ the start of the performance.",
+     "options": [
+      "prior to",
+      "ahead",
+      "before of",
+      "previously"
+     ],
+     "answer": 0,
+     "explanation": "« prior to » = avant (formel). « before of » n’existe pas, « ahead » demande « of ».",
+     "focus": "prior to"
+    }
+   ]
+  },
+  {
+   "id": "p5-27",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-27-q1",
+     "prompt": "The quarterly report must be ___ to all shareholders by the end of the month.",
+     "options": [
+      "distributing",
+      "distribution",
+      "distribute",
+      "distributed"
+     ],
+     "answer": 3,
+     "explanation": "Passif après un modal : must be + participe passé.",
+     "focus": "passif"
+    }
+   ]
+  },
+  {
+   "id": "p5-28",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Lexique : vocabulaire professionnel",
+   "questions": [
+    {
+     "id": "p5-28-q1",
+     "prompt": "The factory has ___ its production capacity to meet the growing demand.",
+     "options": [
+      "increased",
+      "risen",
+      "grown up",
+      "arisen"
+     ],
+     "answer": 0,
+     "explanation": "« increase » est transitif (il a un complément). « rise » et « arise » sont intransitifs.",
+     "focus": "verbe transitif"
+    }
+   ]
+  },
+  {
+   "id": "p5-29",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : comparatifs",
+   "questions": [
+    {
+     "id": "p5-29-q1",
+     "prompt": "Of the two proposals, the second one is clearly ___.",
+     "options": [
+      "good",
+      "best",
+      "better",
+      "the best"
+     ],
+     "answer": 2,
+     "explanation": "Comparaison entre deux éléments → comparatif (better).",
+     "focus": "comparatif"
+    }
+   ]
+  },
+  {
+   "id": "p5-30",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : relatives et participes",
+   "questions": [
+    {
+     "id": "p5-30-q1",
+     "prompt": "Employees ___ to attend the workshop should register online by Wednesday.",
+     "options": [
+      "wishing",
+      "wishes",
+      "wished",
+      "wish"
+     ],
+     "answer": 0,
+     "explanation": "Relative réduite : employees wishing = employees who wish.",
+     "focus": "participe présent"
+    }
+   ]
+  },
+  {
+   "id": "p5-31",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-31-q1",
+     "prompt": "The company will reimburse travel expenses ___ they are supported by receipts.",
+     "options": [
+      "provided that",
+      "in case of",
+      "even",
+      "unless"
+     ],
+     "answer": 0,
+     "explanation": "« provided that » = à condition que. « unless » (à moins que) donnerait le sens inverse.",
+     "focus": "condition"
+    }
+   ]
+  },
+  {
+   "id": "p5-32",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-32-q1",
+     "prompt": "The CEO’s speech was so ___ that many employees asked for a copy.",
+     "options": [
+      "inspire",
+      "inspiration",
+      "inspiring",
+      "inspired"
+     ],
+     "answer": 2,
+     "explanation": "Adjectif en -ing : ce qui inspire. En -ed : la personne inspirée.",
+     "focus": "-ing / -ed"
+    }
+   ]
+  },
+  {
+   "id": "p5-33",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Lexique : collocations",
+   "questions": [
+    {
+     "id": "p5-33-q1",
+     "prompt": "The renovation project was completed two weeks ahead of ___.",
+     "options": [
+      "schedule",
+      "program",
+      "timeline",
+      "plan"
+     ],
+     "answer": 0,
+     "explanation": "Expression : « ahead of schedule » = en avance sur le planning.",
+     "focus": "expression figée"
+    }
+   ]
+  },
+  {
+   "id": "p5-34",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : prépositions",
+   "questions": [
+    {
+     "id": "p5-34-q1",
+     "prompt": "Ms. Dubois will be ___ charge of the Paris office while Mr. Klein is on leave.",
+     "options": [
+      "under",
+      "at",
+      "on",
+      "in"
+     ],
+     "answer": 3,
+     "explanation": "Expression : « in charge of » = responsable de.",
+     "focus": "in charge of"
+    }
+   ]
+  },
+  {
+   "id": "p5-35",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-35-q1",
+     "prompt": "The contract will expire at the end of the year unless it is ___.",
+     "options": [
+      "renew",
+      "renewed",
+      "renewal",
+      "renewing"
+     ],
+     "answer": 1,
+     "explanation": "Passif : is + participe passé.",
+     "focus": "passif"
+    }
+   ]
+  },
+  {
+   "id": "p5-36",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : prépositions",
+   "questions": [
+    {
+     "id": "p5-36-q1",
+     "prompt": "The supplier has promised to deliver the parts ___ two business days.",
+     "options": [
+      "among",
+      "within",
+      "until",
+      "since"
+     ],
+     "answer": 1,
+     "explanation": "« within » + durée = dans un délai de.",
+     "focus": "within"
+    }
+   ]
+  },
+  {
+   "id": "p5-37",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : pronoms et déterminants",
+   "questions": [
+    {
+     "id": "p5-37-q1",
+     "prompt": "Each of the participants ___ a certificate at the end of the course.",
+     "options": [
+      "receive",
+      "receiving",
+      "have received",
+      "receives"
+     ],
+     "answer": 3,
+     "explanation": "« Each of » + verbe au singulier.",
+     "focus": "accord sujet-verbe"
+    }
+   ]
+  },
+  {
+   "id": "p5-38",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : pronoms et déterminants",
+   "questions": [
+    {
+     "id": "p5-38-q1",
+     "prompt": "The new safety regulations apply to ___ employees, including part-time staff.",
+     "options": [
+      "each",
+      "every",
+      "all",
+      "any of"
+     ],
+     "answer": 2,
+     "explanation": "« every » et « each » sont suivis d’un nom singulier ; « all » + pluriel.",
+     "focus": "déterminant"
+    }
+   ]
+  },
+  {
+   "id": "p5-39",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : relatives et participes",
+   "questions": [
+    {
+     "id": "p5-39-q1",
+     "prompt": "Having reviewed all the applications, ___.",
+     "options": [
+      "it was decided to interview three people",
+      "the committee selected three candidates",
+      "three candidates were selected",
+      "the selection was made"
+     ],
+     "answer": 1,
+     "explanation": "Le sujet de la principale doit être celui qui a fait l’action du participe : c’est le comité qui a examiné les candidatures.",
+     "focus": "participe et sujet"
+    }
+   ]
+  },
+  {
+   "id": "p5-40",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : nature des mots",
+   "questions": [
+    {
+     "id": "p5-40-q1",
+     "prompt": "The airline apologized to passengers for the ___ caused by the strike.",
+     "options": [
+      "inconveniently",
+      "inconvenienced",
+      "inconvenience",
+      "inconvenient"
+     ],
+     "answer": 2,
+     "explanation": "Après « the », il faut un nom : the inconvenience (le désagrément).",
+     "focus": "nom"
+    }
+   ]
+  },
+  {
+   "id": "p5-41",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Lexique : vocabulaire professionnel",
+   "questions": [
+    {
+     "id": "p5-41-q1",
+     "prompt": "The financial analyst ___ that the company’s revenue will double within five years.",
+     "options": [
+      "preserves",
+      "predicts",
+      "proceeds",
+      "prevents"
+     ],
+     "answer": 1,
+     "explanation": "« predict » = prédire. Le sens impose ce verbe suivi de « that ».",
+     "focus": "vocabulaire"
+    }
+   ]
+  },
+  {
+   "id": "p5-42",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-42-q1",
+     "prompt": "The manager insisted that the report ___ revised before the meeting.",
+     "options": [
+      "be",
+      "is",
+      "will be",
+      "was"
+     ],
+     "answer": 0,
+     "explanation": "Après « insist that », on utilise le subjonctif : base verbale sans -s (be).",
+     "focus": "subjonctif"
+    }
+   ]
+  },
+  {
+   "id": "p5-43",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-43-q1",
+     "prompt": "Visitors are not permitted to enter the laboratory ___ accompanied by a staff member.",
+     "options": [
+      "except",
+      "without",
+      "otherwise",
+      "unless"
+     ],
+     "answer": 3,
+     "explanation": "« unless (they are) accompanied » = à moins d’être accompagnés.",
+     "focus": "unless"
+    }
+   ]
+  },
+  {
+   "id": "p5-44",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : temps et formes verbales",
+   "questions": [
+    {
+     "id": "p5-44-q1",
+     "prompt": "The company has hired a consultant to help it ___ its operating costs.",
+     "options": [
+      "reduce",
+      "reducing",
+      "reduction",
+      "reduced"
+     ],
+     "answer": 0,
+     "explanation": "« help somebody (to) do » : base verbale.",
+     "focus": "help + base verbale"
+    }
+   ]
+  },
+  {
+   "id": "p5-45",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : pronoms et déterminants",
+   "questions": [
+    {
+     "id": "p5-45-q1",
+     "prompt": "Despite ___ efforts, the team was unable to finish the project on time.",
+     "options": [
+      "they",
+      "their",
+      "theirs",
+      "them"
+     ],
+     "answer": 1,
+     "explanation": "Déterminant possessif devant le nom « efforts ».",
+     "focus": "possessif"
+    }
+   ]
+  },
+  {
+   "id": "p5-46",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-46-q1",
+     "prompt": "The meeting has been rescheduled ___ the CEO can attend.",
+     "options": [
+      "such that",
+      "in order to",
+      "so that",
+      "as long"
+     ],
+     "answer": 2,
+     "explanation": "« so that » + proposition = afin que. « in order to » + verbe.",
+     "focus": "but"
+    }
+   ]
+  },
+  {
+   "id": "p5-47",
+   "part": 5,
+   "difficulty": 3,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-47-q1",
+     "prompt": "Only after the audit was completed ___ the extent of the losses.",
+     "options": [
+      "the company realized",
+      "the company did realize",
+      "realized the company",
+      "did the company realize"
+     ],
+     "answer": 3,
+     "explanation": "Après « Only after … » en tête de phrase, on fait l’inversion auxiliaire-sujet.",
+     "focus": "inversion"
+    }
+   ]
+  },
+  {
+   "id": "p5-48",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : comparatifs",
+   "questions": [
+    {
+     "id": "p5-48-q1",
+     "prompt": "Mr. Park is ___ experienced than any other member of the team.",
+     "options": [
+      "more",
+      "most",
+      "much",
+      "the most"
+     ],
+     "answer": 0,
+     "explanation": "« than » impose un comparatif : more experienced than.",
+     "focus": "comparatif"
+    }
+   ]
+  },
+  {
+   "id": "p5-49",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-49-q1",
+     "prompt": "The shipment was delayed; ___, the customer received a discount on the next order.",
+     "options": [
+      "whereas",
+      "in spite of",
+      "as a result",
+      "even though"
+     ],
+     "answer": 2,
+     "explanation": "Connecteur de conséquence placé entre deux phrases : as a result (par conséquent).",
+     "focus": "connecteur"
+    }
+   ]
+  },
+  {
+   "id": "p5-50",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Lexique : collocations",
+   "questions": [
+    {
+     "id": "p5-50-q1",
+     "prompt": "The new regulations will take ___ on January 1.",
+     "options": [
+      "affect",
+      "effect",
+      "effective",
+      "effectively"
+     ],
+     "answer": 1,
+     "explanation": "Expression : « take effect » = entrer en vigueur. « affect » est un verbe.",
+     "focus": "expression figée"
+    }
+   ]
+  },
+  {
+   "id": "p5-51",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : conjonctions et connecteurs",
+   "questions": [
+    {
+     "id": "p5-51-q1",
+     "prompt": "Ms. Rivera was promoted to regional manager ___ her outstanding sales record.",
+     "options": [
+      "although",
+      "so",
+      "because",
+      "because of"
+     ],
+     "answer": 3,
+     "explanation": "« because of » + groupe nominal (her record).",
+     "focus": "because of"
+    }
+   ]
+  },
+  {
+   "id": "p5-52",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Grammaire : pronoms et déterminants",
+   "questions": [
+    {
+     "id": "p5-52-q1",
+     "prompt": "The conference room is equipped with ___ latest video-conferencing technology.",
+     "options": [
+      "a",
+      "the",
+      "any",
+      "an"
+     ],
+     "answer": 1,
+     "explanation": "Superlatif (latest) → article défini « the ».",
+     "focus": "article"
+    }
+   ]
+  },
+  {
+   "id": "p5-53",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Lexique : vocabulaire professionnel",
+   "questions": [
+    {
+     "id": "p5-53-q1",
+     "prompt": "All visitors must ___ in at the front desk upon arrival.",
+     "options": [
+      "signing",
+      "signed",
+      "sign",
+      "signature"
+     ],
+     "answer": 2,
+     "explanation": "Après « must », base verbale : « sign in » = se présenter, signer le registre.",
+     "focus": "verbe à particule"
+    }
+   ]
+  },
+  {
+   "id": "p5-54",
+   "part": 5,
+   "difficulty": 2,
+   "theme": "Grammaire : comparatifs",
+   "questions": [
+    {
+     "id": "p5-54-q1",
+     "prompt": "The quality of the new product is ___ higher than that of its competitors.",
+     "options": [
+      "considerably",
+      "consider",
+      "considerable",
+      "consideration"
+     ],
+     "answer": 0,
+     "explanation": "Un adverbe modifie le comparatif « higher ».",
+     "focus": "adverbe + comparatif"
+    }
+   ]
+  },
+  {
+   "id": "p5-55",
+   "part": 5,
+   "difficulty": 1,
+   "theme": "Lexique : vocabulaire professionnel",
+   "questions": [
+    {
+     "id": "p5-55-q1",
+     "prompt": "Interested candidates should send their applications to the human resources ___.",
+     "options": [
+      "departure",
+      "depart",
+      "department",
+      "departing"
+     ],
+     "answer": 2,
+     "explanation": "Groupe nominal : human resources department (service RH).",
+     "focus": "nom composé"
+    }
+   ]
+  }
+ ]
+}
