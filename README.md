@@ -136,7 +136,7 @@ Comment la liste est construite :
 - **Pilotest** : la première séance du jour porte sur une catégorie faible, en baisse ou jamais travaillée ; indiquez dans *Pilotest → Catégories* si chaque catégorie relève de Psy 1 ou de Psy 2.
 - **Tâches ponctuelles** (dossier…) : réparties avant leur échéance. Ajoutez-les dans les réglages (ou via le fichier profil) ; durées à ajuster.
 - **Alertes** : l'appli signale les épreuves qui tombent un jour de cours ou de travail (absence à prévoir).
-- **Rappels** : en bas de la page *Planning*, « Créer le fichier de rappels (.ics) » produit les séances des semaines à venir (heure, durée, contenu, alerte). Sur l'iPhone, ouvrez l'appli dans Safari, créez le fichier puis touchez « Ajouter tout » : le Calendrier vous prévient même appli fermée. Refaites un fichier après un changement de réglages (sans réimporter deux fois la même période).
+- **Rappels** : en bas de la page *Planning*, « Créer le fichier de rappels (.ics) » produit les séances des semaines à venir (heure, durée, contenu, alerte). Sur l'iPhone (depuis l'icône de l'appli ou dans Safari), créez le fichier puis touchez « Ajouter tout » : le Calendrier vous prévient même appli fermée. Refaites un fichier après un changement de réglages (sans réimporter deux fois la même période).
 
 ### Oral d'anglais et entretien Psy 2
 

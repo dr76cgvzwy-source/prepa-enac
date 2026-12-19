@@ -60,8 +60,8 @@ export function RemindersCard({ ctx }: { ctx: PlannerContext }) {
       <details style={{ marginTop: 12 }}>
         <summary>Comment l’ajouter au Calendrier de l’iPhone ?</summary>
         <ol className="small">
-          <li>Sur l’iPhone, ouvrez l’appli <b>dans Safari</b> et touchez « Créer le fichier de rappels ».</li>
-          <li>Safari affiche les événements : touchez <b>« Ajouter tout »</b>, puis choisissez un calendrier (créez-en un nommé « Prépa ENAC » pour pouvoir tout supprimer d’un coup).</li>
+          <li>Sur l’iPhone, dans l’appli (depuis son icône ou dans Safari), touchez « Créer le fichier de rappels ».</li>
+          <li>L’iPhone affiche les événements : touchez <b>« Ajouter tout »</b>, puis choisissez un calendrier (créez-en un nommé « Prépa ENAC » pour pouvoir tout supprimer d’un coup).</li>
           <li>Si rien ne s’affiche, touchez le fichier dans les Téléchargements (ou dans l’appli Fichiers).</li>
           <li>Ne réimportez pas deux fois la même période (sinon les séances apparaissent en double) : l’appli propose de reprendre après la dernière période.</li>
         </ol>
